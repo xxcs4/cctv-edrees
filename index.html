@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edrees Almahrooqi For CCTV Services</title>
+<meta name="description" content="CCTV camera supply, installation and repair in Adam, Oman. Hikvision systems set up for viewing on your phone.">
+<meta name="theme-color" content="#0c1424">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Readex+Pro:wght@300;400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: one night scene you can drag between grey and color; everything else stays quiet around it. */
+  --night:#0c1424; --panel:#141f36; --line:#2a3854; --text:#edf0f6; --muted:#a3aec4; --lamp:#f4ad42; --lamp-ink:#231703; --rec:#ef5350;
+  --display:"Reem Kufi","Readex Pro",system-ui,sans-serif; --body:"Readex Pro",system-ui,-apple-system,"Segoe UI",sans-serif; --osd:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--text);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;flex-wrap:wrap}
+.brand{font:500 15px/1.3 var(--body);letter-spacing:.01em;max-width:60%}
+.brand b{display:block;font:700 12px/1 var(--osd);color:var(--lamp);letter-spacing:.14em;margin-bottom:5px}
+.top{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);font:500 15px var(--body);text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--muted)}
+.btn.go{background:var(--lamp);border-color:var(--lamp);color:var(--lamp-ink);font-weight:600}
+.btn.go:hover{filter:brightness(1.07)}
+.btn.sm{min-height:38px;padding:0 14px;font-size:14px}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1fr;gap:28px;padding:28px 0 56px}
+@media(min-width:880px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:48px;padding:48px 0 80px}}
+h1{font:700 clamp(38px,7vw,68px)/1.04 var(--display);margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+[dir=rtl] h1{line-height:1.25;letter-spacing:0}
+h1 em{font-style:normal;color:var(--lamp)}
+.lede{color:var(--muted);font-size:18px;max-width:34em;margin:0 0 26px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.feed{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000;aspect-ratio:16/10;--split:50%}
+.feed svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.feed .ir{filter:grayscale(1) brightness(.72) contrast(1.15)}
+.feed .color{clip-path:inset(0 0 0 var(--split))}
+.feed .bar{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:var(--lamp);transform:translateX(-1px);pointer-events:none}
+.feed .bar::after{content:"";position:absolute;top:50%;left:50%;width:34px;height:34px;border-radius:50%;background:var(--lamp);transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(244,173,66,.22)}
+.feed input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;direction:ltr}
+.osd{position:absolute;font:500 11px/1 var(--osd);letter-spacing:.08em;color:#fff;text-shadow:0 1px 2px #000;pointer-events:none;direction:ltr}
+.osd.tl{top:12px;left:12px}.osd.tr{top:12px;right:12px;display:flex;gap:7px;align-items:center}.osd.bl{bottom:12px;left:12px}.osd.br{bottom:12px;right:12px}
+.osd i{width:8px;height:8px;border-radius:50%;background:var(--rec);animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.cap{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px;margin-top:10px;direction:ltr}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(26px,4vw,36px)/1.15 var(--display);margin:0 0 10px;text-wrap:balance}
+[dir=rtl] h2{line-height:1.4}
+.sub{color:var(--muted);max-width:42em;margin:0 0 30px}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.pack{display:flex;flex-direction:column;gap:14px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.pack h3{font:700 22px/1.2 var(--display);margin:0}
+.pack p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+.price{font:600 15px var(--body);color:var(--muted)}
+.price b{font:700 34px/1 var(--display);color:var(--lamp);font-variant-numeric:tabular-nums;margin:0 6px}
+.pack ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px;flex:1}
+.pack li{padding-inline-start:18px;position:relative}
+.pack li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:8px;height:2px;background:var(--lamp)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s}
+.steps li::before{content:"0" counter(s);display:block;font:500 13px var(--osd);color:var(--lamp);letter-spacing:.12em;margin-bottom:10px}
+.steps h3{font:600 18px/1.3 var(--body);margin:0 0 6px}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+.two{display:grid;gap:36px}
+@media(min-width:880px){.two{grid-template-columns:5fr 6fr;gap:56px}}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+label.full{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--night);color:var(--text);font:400 16px var(--body)}
+textarea{min-height:84px;resize:vertical}
+.send{grid-column:1/-1;display:grid;gap:10px}
+.fallback{grid-column:1/-1;padding:14px;border:1px dashed var(--line);border-radius:10px;font-size:14px;color:var(--muted)}
+.fallback pre{white-space:pre-wrap;font:400 14px/1.5 var(--body);color:var(--text);margin:10px 0}
+footer{padding:28px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;display:grid;gap:6px}
+[hidden]{display:none!important}
+.subh{font:600 13px var(--osd);letter-spacing:.12em;text-transform:uppercase;color:var(--lamp);margin:30px 0 4px}
+.subh+.sub{margin:0 0 16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.tabs button{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);font:500 14px var(--body);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--lamp);border-color:var(--lamp);color:#111}
+.pack .grp{font:500 11.5px var(--osd);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+[dir=rtl] .pack .grp,[dir=rtl] .subh{letter-spacing:0;font-family:var(--body);font-weight:600}
+.plan .price b{margin-inline-start:0}
+.fixes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.fix{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.fix{text-decoration:none;transition:border-color .15s}.fix:hover,.fix:focus-visible{border-color:var(--lamp)}
+.fix .t{flex:1;min-width:0}.fix h3{font:600 16px/1.3 var(--body);margin:0 0 3px}.fix p{margin:0;color:var(--muted);font-size:13.5px}
+.fix .pr{text-align:end;white-space:nowrap}.fix .pr b{display:block;font:700 22px/1 var(--display);color:var(--lamp)}.fix .pr small{color:var(--muted);font-size:12px}
+.fixnote{margin:14px 0 0;color:var(--muted);font-size:14px}
+.plan .per{font:500 13px var(--body);color:var(--muted)}
+.cams{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.cam{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.cam .pic{aspect-ratio:10/7;background:radial-gradient(120% 90% at 50% 35%,#e9edf4 0%,#c9d1de 60%,#9aa6b8 100%);display:grid;place-items:center}
+.cam .pic svg,.cam .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.cam .body{display:flex;flex-direction:column;gap:10px;padding:16px 16px 18px;flex:1}
+.cam h3{font:700 19px/1.25 var(--display);margin:0}
+.cam .model{font:500 11.5px var(--osd);color:var(--muted);letter-spacing:.04em;direction:ltr;text-align:start}
+.cam ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px;flex:1;align-content:start}
+.cam li{padding-inline-start:16px;position:relative}
+.cam li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:7px;height:2px;background:var(--lamp)}
+.cam .price{font-size:14px}
+.cam .price b{font-size:28px;margin:0 5px}
+.fp{display:grid;gap:28px}
+@media(min-width:880px){.fp{grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:start}}
+.fpctl{display:grid;gap:14px}
+.fpctl .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fpview{border-radius:14px;background:#fff;border:1px solid var(--line);overflow:hidden;min-height:240px;display:grid;place-items:center;color:#4b5568;position:relative}
+.fpview svg{display:block;width:100%;height:auto}
+.fpview .ph{padding:28px;text-align:center;max-width:30em;font-size:15px}
+.fpres{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:15px}
+.fpres span{color:var(--muted)}
+.fpres b{font-variant-numeric:tabular-nums}
+.fpres .big{font:700 30px/1 var(--display);color:var(--lamp)}
+.fpnote{color:var(--muted);font-size:13.5px;margin:0}
+.fpkey{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.fpkey i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-inline-end:6px}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.osd i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a3a"/><stop offset="1" stop-color="#27406b"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd58a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd58a" stop-opacity="0"/></radialGradient>
+  <g id="scene">
+    <rect width="640" height="400" fill="url(#sky)"/>
+    <g fill="#dfe8ff"><circle cx="70" cy="42" r="1.4"/><circle cx="188" cy="70" r="1"/><circle cx="301" cy="30" r="1.5"/><circle cx="422" cy="58" r="1"/><circle cx="548" cy="36" r="1.4"/><circle cx="604" cy="92" r="1"/></g>
+    <polygon points="0,205 90,150 170,190 260,128 360,186 450,142 560,192 640,160 640,240 0,240" fill="#1d2f52"/>
+    <rect x="330" y="150" width="250" height="120" fill="#c9a877"/><rect x="330" y="142" width="250" height="10" fill="#a98958"/>
+    <g fill="#ffcf73"><path d="M362 222v-30a16 16 0 0 1 32 0v30z"/><path d="M430 222v-30a16 16 0 0 1 32 0v30z"/></g>
+    <rect x="505" y="196" width="40" height="74" rx="20" fill="#6b4a2b"/>
+    <rect x="0" y="232" width="640" height="46" fill="#b89668"/><rect x="0" y="226" width="640" height="8" fill="#96784f"/>
+    <rect x="150" y="212" width="120" height="66" fill="#1f7a70"/><path d="M150 212a60 26 0 0 1 120 0z" fill="#1f7a70"/>
+    <g stroke="#e9c46a" stroke-width="3" fill="none"><path d="M210 190v88"/><circle cx="180" cy="244" r="12"/><circle cx="240" cy="244" r="12"/></g>
+    <rect x="0" y="278" width="640" height="122" fill="#6f6252"/><rect x="0" y="278" width="640" height="6" fill="#544a3d"/>
+    <rect x="72" y="150" width="12" height="130" fill="#6d4c2f"/>
+    <g fill="#2f7d3a"><ellipse cx="78" cy="146" rx="62" ry="13" transform="rotate(-24 78 146)"/><ellipse cx="78" cy="146" rx="62" ry="13" transform="rotate(24 78 146)"/><ellipse cx="78" cy="140" rx="54" ry="12" transform="rotate(-62 78 140)"/><ellipse cx="78" cy="140" rx="54" ry="12" transform="rotate(62 78 140)"/></g>
+    <circle cx="300" cy="170" r="90" fill="url(#glow)"/><rect x="297" y="170" width="6" height="62" fill="#3a3f4b"/><circle cx="300" cy="168" r="7" fill="#ffe6a8"/>
+    <path d="M392 330h196v-36l-28-6-20-30h-92l-20 34-36 6z" fill="#b3261e"/><path d="M452 264h34v26h-48zM494 264h40l16 26h-56z" fill="#9fd3ff"/>
+    <g fill="#15171c"><circle cx="436" cy="332" r="18"/><circle cx="546" cy="332" r="18"/></g><g fill="#8b8f99"><circle cx="436" cy="332" r="8"/><circle cx="546" cy="332" r="8"/></g>
+    <rect x="580" y="298" width="8" height="12" fill="#ff5a3c"/>
+    <circle cx="318" cy="268" r="11" fill="#d9a074"/><rect x="304" y="280" width="28" height="52" rx="8" fill="#2563c9"/><rect x="306" y="328" width="10" height="34" fill="#22262e"/><rect x="320" y="328" width="10" height="34" fill="#22262e"/>
+  </g>
+</defs></svg>
+
+<div class="wrap">
+  <header>
+    <div class="brand"><b>CCTV · <span data-t="areaUp"></span></b><span id="bizName"></span></div>
+    <div class="top">
+      <button class="btn sm" id="lang" type="button" aria-label="Switch language">العربية</button>
+      <a class="btn sm go" href="#quote" data-t="navCta"></a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1 data-t="h1"></h1>
+      <p class="lede" data-t="lede"></p>
+      <div class="row"><a class="btn go" href="#quote" data-t="cta"></a><a class="btn" href="#packages" data-t="cta2"></a></div>
+    </div>
+    <div>
+      <div class="feed" id="feed">
+        <svg class="ir" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#scene"/></svg>
+        <svg class="color" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a house gate at night, half in grey and half in color"><use href="#scene"/></svg>
+        <div class="bar"></div>
+        <div class="osd tl">CAM 02 · GATE</div><div class="osd tr"><i></i><span id="clock">00:00:00</span></div><div class="osd bl" id="date"></div><div class="osd br">4MP</div>
+        <input id="split" type="range" min="4" max="96" value="50" aria-label="Drag to compare standard and color night vision">
+      </div>
+      <div class="cap"><span data-t="capL"></span><span data-t="capR"></span></div>
+    </div>
+  </div>
+
+  <section id="packages">
+    <h2 data-t="pkTitle"></h2><p class="sub" data-t="pkSub"></p>
+    <div class="packs" id="packs"></div>
+  </section>
+
+  <section id="cameras">
+    <h2 data-t="cmTitle"></h2><p class="sub" data-t="cmSub"></p>
+    <div class="cams" id="cams"></div>
+    <div id="wifiBox"><h3 class="subh" data-t="wfTitle"></h3><p class="sub" data-t="wfSub"></p>
+    <div class="cams" id="wcams"></div></div>
+  </section>
+
+  <section id="more">
+    <h2 data-t="moTitle"></h2><p class="sub" data-t="moSub"></p>
+    <div class="tabs" id="moTabs" role="group"></div>
+    <div class="packs" id="sols"></div>
+  </section>
+
+  <section id="repair">
+    <h2 data-t="fxTitle"></h2><p class="sub" data-t="fxSub"></p>
+    <div class="fixes" id="fixes"></div>
+    <p class="fixnote" data-t="fxNote"></p>
+  </section>
+
+  <section id="care">
+    <h2 data-t="caTitle"></h2><p class="sub" data-t="caSub"></p>
+    <div class="packs" id="plans"></div>
+  </section>
+
+  <section id="floorplan">
+    <h2 data-t="fpTitle"></h2><p class="sub" data-t="fpSub"></p>
+    <div class="fp">
+      <div class="fpctl">
+        <div class="row"><label class="btn go" for="fp-file" data-t="fpUpload"></label><input type="file" id="fp-file" accept="image/*" hidden></div>
+        <div class="row2">
+          <label><span data-t="fpLong"></span><input id="fp-long" type="number" min="3" max="300" step="0.5" value="20" inputmode="decimal"></label>
+          <label><span data-t="fpCover"></span><select id="fp-cover"></select></label>
+        </div>
+        <label><span data-t="fpPack"></span><select id="fp-pack"></select></label>
+        <div class="fpres" id="fp-res" hidden></div>
+        <a class="btn go" id="fp-send" target="_blank" rel="noopener" hidden data-t="fpSend"></a>
+        <p class="fpnote" data-t="fpPrivacy"></p>
+      </div>
+      <div>
+        <div class="fpview" id="fp-view"><div class="ph" data-t="fpEmpty"></div></div>
+        <div class="fpkey" id="fp-key" hidden style="margin-top:10px"><span><i style="background:rgba(214,48,49,.6)"></i><span data-t="fpKeyWalls"></span></span><span><i style="background:rgba(244,173,66,.55)"></i><span data-t="fpKeyView"></span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-t="howTitle"></h2><p class="sub" data-t="howSub"></p>
+    <ol class="steps">
+      <li><h3 data-t="s1"></h3><p data-t="s1p"></p></li>
+      <li><h3 data-t="s2"></h3><p data-t="s2p"></p></li>
+      <li><h3 data-t="s3"></h3><p data-t="s3p"></p></li>
+    </ol>
+  </section>
+
+  <section id="quote">
+    <div class="two">
+      <div>
+        <h2 data-t="formTitle"></h2><p class="sub" data-t="formSub"></p>
+        <h3 data-t="svTitle" style="font:600 18px/1.3 var(--body);margin:28px 0 6px"></h3><p class="sub" data-t="svText" style="margin:0"></p>
+      </div>
+      <form id="form" autocomplete="on">
+        <label><span data-t="fName"></span><input id="f-name" name="name" autocomplete="name"></label>
+        <label><span data-t="fArea"></span><input id="f-area" name="area"></label>
+        <label><span data-t="fProp"></span><select id="f-prop"></select></label>
+        <label><span data-t="fCams"></span><input id="f-cams" type="number" min="1" max="64" inputmode="numeric" value="4"></label>
+        <label class="full"><span data-t="fPack"></span><select id="f-pack"></select></label>
+        <label class="full"><span data-t="fNotes"></span><textarea id="f-notes"></textarea></label>
+        <div class="send" id="sendBox"><a class="btn go" id="send" target="_blank" rel="noopener" data-t="send"></a></div>
+        <div class="fallback" id="fallback" hidden>
+          <span data-t="noWa"></span> <b id="mail"></b>
+          <pre id="msgOut"></pre>
+          <button class="btn sm" type="button" id="copy" data-t="copy"></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer><span id="footName"></span><span id="footMail"></span><span data-t="foot"></span></footer>
+</div>
+
+<script>
+// Pure business logic shared by the app, the landing-page build and the tests.
+const Core = (() => {
+  const r3 = n => Math.round((+n || 0) * 1000) / 1000;
+  const money = n => r3(n).toFixed(3);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const pad = n => String(n).padStart(2, '0');
+  const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const parseYmd = s => { const [y, m, d] = String(s || '').slice(0, 10).split('-').map(Number); return new Date(y || 1970, (m || 1) - 1, d || 1); };
+  const days = (from, to) => Math.round((parseYmd(to) - parseYmd(from)) / 864e5);
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const longDate = s => { const d = parseYmd(s); return `${MONTHS[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`; };
+  const shortDate = s => { const d = parseYmd(s); return `${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`; };
+  const toLatinDigits = s => String(s ?? '').replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[۰-۹]/g, c => '۰۱۲۳۴۵۶۷۸۹'.indexOf(c));
+  const docId = s => String(s).trim().replace(/[^A-Za-z0-9_\-.~:@+]/g, '_').slice(0, 120) || 'x';
+  const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+  // ---- pricing ----
+  const landed = (p, s = {}) => r3((+p.cost || 0) * (1 + (s.costVatPct ?? 5) / 100));
+  const roundUp = (n, step) => step > 0 ? r3(Math.ceil(r3(n) / step - 1e-9) * step) : r3(n);
+  function sellPrice(p, s = {}) {
+    if (p.sell != null && p.sell !== '') return r3(p.sell);
+    const l = landed(p, s);
+    return roundUp(Math.max(l * (1 + (s.markupPct ?? 30) / 100), l + (s.minMargin ?? 0)), s.roundTo ?? 0.5);
+  }
+  function totals(doc) {
+    const items = doc.items || [];
+    const subtotal = r3(items.reduce((a, i) => a + (+i.qty || 0) * (+i.price || 0), 0));
+    const discount = r3(Math.min(subtotal, Math.max(0, +(doc.discount && doc.discount.amount) || 0)));
+    const net = r3(subtotal - discount);
+    const vat = doc.vatPct ? r3(net * doc.vatPct / 100) : 0;
+    const total = r3(net + vat);
+    const paid = r3(Math.min(total, Math.max(0, +doc.paid || 0)));
+    const cost = r3(items.reduce((a, i) => a + (+i.qty || 0) * (+i.cost || 0), 0));
+    return { subtotal, discount, net, vat, total, paid, balance: r3(total - paid), cost, profit: r3(net - cost) };
+  }
+  function nextNumber(prefix, date, taken) {
+    const base = `${prefix}-${String(date).slice(0, 4)}-${String(date).slice(5, 7)}${String(date).slice(8, 10)}`;
+    const set = new Set(taken);
+    if (!set.has(base)) return base;
+    for (let i = 2; ; i++) if (!set.has(`${base}-${i}`)) return `${base}-${i}`;
+  }
+  const findProduct = (products, model) => { const m = String(model || '').toLowerCase(); return m ? products.find(p => String(p.model).toLowerCase() === m) : undefined; };
+  const itemDesc = (p, s = {}) => (p.internal || s.showModels === false || !p.model) ? (p.name || p.model) : (p.name ? `${p.name} (${p.model})` : p.model);
+  const lineFor = (p, qty, s) => ({ desc: itemDesc(p, s), model: p.model, qty, price: sellPrice(p, s), cost: landed(p, s) });
+  function bundleItems(b, n, opt, products, s = {}) {
+    const items = [], warn = [];
+    const cam = findProduct(products, b.camera);
+    if (cam) items.push(lineFor(cam, n, s)); else warn.push(`Camera ${b.camera} is not in the price book`);
+    let rec = findProduct(products, b.recorder);
+    if (rec && rec.channels && n > rec.channels) {
+      const big = findProduct(products, b.recorderLarge);
+      if (big && (!big.channels || n <= big.channels)) rec = big; else warn.push(`${n} cameras need a recorder with more than ${rec.channels} channels`);
+    }
+    if (rec) items.push(lineFor(rec, 1, s)); else warn.push(`Recorder ${b.recorder} is not in the price book`);
+    if (opt && opt.hdd) { const h = findProduct(products, opt.hdd); if (h) items.push(lineFor(h, 1, s)); }
+    if (opt && opt.cable) { const c = findProduct(products, opt.cable); if (c) items.push(lineFor(c, 1, s)); }
+    const fee = s.installFee ?? 6;
+    if (fee > 0) items.push({ desc: 'Professional installation, configuration and testing (per camera)', qty: n, price: r3(fee), cost: 0 });
+    return { items, warn };
+  }
+  const bundlePrice = (b, n, opt, products, s) => totals({ items: bundleItems(b, n, opt, products, s).items });
+
+  // ---- reading WhatsApp text without AI ----
+  function parsePrices(text) {
+    const out = [];
+    for (const raw of String(text || '').split(/\n+/)) {
+      const line = raw.replace(/\*/g, '');
+      const pm = line.match(/(\d+(?:[.,]\d+)?)\s*\+\s*va\s*t/i);
+      if (!pm) continue;
+      const price = parseFloat(pm[1].replace(',', '.'));
+      const before = line.slice(0, pm.index);
+      let models = before.match(/\bi?DS-[A-Z0-9]+(?:[-\/][A-Z0-9]+)*/gi) || [];
+      if (!models.length) {
+        const tb = before.match(/(\d+)\s*TB\b/i);
+        if (tb) models = [`HDD-${tb[1]}TB`]; else if (/cat\s*6/i.test(before)) models = ['CAT6-305M'];
+      }
+      for (const m of models) {
+        const hit = out.find(o => o.model.toLowerCase() === m.toLowerCase());
+        if (hit) hit.price = price; else out.push({ model: m, price });
+      }
+    }
+    return out;
+  }
+  function parseWebsiteLead(text) {
+    const t = String(text || '');
+    if (!/quote request|طلب عرض سعر/i.test(t)) return null;
+    const get = (...labels) => { for (const l of labels) { const m = t.match(new RegExp('^\\s*' + l + '\\s*[:：]\\s*(.+)$', 'mi')); if (m) return m[1].trim(); } return ''; };
+    const cams = parseInt(toLatinDigits(get('Cameras', 'عدد الكاميرات')), 10);
+    return { name: get('Name', 'الاسم'), phone: get('Phone', 'الهاتف'), place: get('Area', 'المنطقة'), property: get('Property', 'نوع المكان'), cameras: isNaN(cams) ? null : cams, packageName: get('Package', 'الباقة'), notes: get('Notes', 'ملاحظات') };
+  }
+  function normalizePhone(p) {
+    let d = toLatinDigits(p).replace(/\D/g, '');
+    if (d.startsWith('00')) d = d.slice(2);
+    if (d.length === 8) d = '968' + d;
+    return d;
+  }
+  const waLink = (phone, text) => { const d = normalizePhone(phone); return `https://wa.me/${d}${text ? `?text=${encodeURIComponent(text)}` : ''}`; };
+
+  // ---- what needs attention ----
+  function todos(S, today) {
+    const s = S.settings || {}, out = [];
+    for (const l of S.leads || []) if (l.status === 'new') out.push({ sev: 'warn', kind: 'lead', id: l.id, title: `Reply to ${l.name || 'new inquiry'}`, sub: l.summary || String(l.message || '').slice(0, 90) });
+    for (const q of S.quotes || []) {
+      const name = (q.customer && q.customer.name) || 'customer';
+      if (q.status === 'draft') out.push({ sev: 'info', kind: 'quote', id: q.id, title: `Send ${q.number}`, sub: `${name} · still a draft` });
+      if (q.status === 'sent') { const d = days(q.sentAt || q.date, today); if (d >= (s.followUpDays ?? 3)) out.push({ sev: 'warn', kind: 'quote', id: q.id, title: `Follow up on ${q.number}`, sub: `${name} · sent ${d} days ago` }); }
+    }
+    for (const i of S.invoices || []) {
+      const t = totals(i); if (t.balance <= 0) continue;
+      const d = days(i.date, today), late = d >= (s.remindDays ?? 7);
+      out.push({ sev: late ? 'bad' : 'info', kind: 'invoice', id: i.id, title: `${late ? 'Send a reminder' : 'Awaiting payment'}: ${i.number}`, sub: `${(i.customer && i.customer.name) || ''} · ${money(t.balance)} OMR · ${d} day${d === 1 ? '' : 's'}` });
+    }
+    for (const j of S.jobs || []) if (j.status !== 'done' && j.date && j.date <= today) out.push({ sev: j.date < today ? 'bad' : 'warn', kind: 'job', id: j.id, title: `${j.date < today ? 'Overdue job' : 'Job today'}: ${j.title || ''}`, sub: `${(j.customer && j.customer.name) || ''} · ${shortDate(j.date)}` });
+    for (const i of S.invoices || []) {
+      const amc = (i.items || []).find(it => /^AMC-/i.test(it.model || '')); if (!amc) continue;
+      const due = days(i.date, today); if (due < 335) continue;
+      const renewed = (S.invoices || []).some(o => o !== i && o.date > i.date && (o.customer && i.customer && o.customer.name === i.customer.name) && (o.items || []).some(it => /^AMC-/i.test(it.model || '')));
+      if (!renewed) out.push({ sev: due >= 365 ? 'warn' : 'info', kind: 'invoice', id: i.id, title: `Renew maintenance plan: ${(i.customer && i.customer.name) || ''}`, sub: `${amc.desc} · started ${shortDate(i.date)} ${String(i.date).slice(0, 4)}` });
+    }
+    const stale = (S.products || []).filter(p => p.updatedAt && days(p.updatedAt, today) > (s.staleDays ?? 60)).length;
+    if (stale) out.push({ sev: 'info', kind: 'prices', title: `${stale} price${stale === 1 ? '' : 's'} older than ${s.staleDays ?? 60} days`, sub: 'Ask your distributor for an update' });
+    if (S.settings && !s.whatsapp) out.push({ sev: 'info', kind: 'setup', title: 'Add your WhatsApp number', sub: 'The landing page button needs it' });
+    const rank = { bad: 0, warn: 1, info: 2 };
+    return out.sort((a, b) => rank[a.sev] - rank[b.sev]);
+  }
+  function monthStats(invoices, ym) {
+    let sales = 0, profit = 0, collected = 0;
+    for (const i of invoices || []) if (String(i.date).slice(0, 7) === ym) { const t = totals(i); sales += t.total; profit += t.profit; collected += t.paid; }
+    return { sales: r3(sales), profit: r3(profit), collected: r3(collected) };
+  }
+
+  // ---- WhatsApp message templates ----
+  function msg(kind, lang, c) {
+    const lines = (c.items || []).map(i => `• ${i.desc} × ${i.qty}`).join('\n');
+    const ar = lang === 'ar', n = c.name ? ` ${c.name}` : '';
+    const T = {
+      quote: ar ? `السلام عليكم${n}،\nمرفق عرض السعر رقم ${c.number} من ${c.biz}.\n${lines}\nالإجمالي: ${c.total} ر.ع.\nالعرض ساري لمدة ${c.valid} يوماً. للتأكيد يرجى الرد على هذه الرسالة.`
+        : `Hello${n},\nHere is quotation ${c.number} from ${c.biz}.\n${lines}\nTotal: ${c.total} OMR\nThe quote is valid for ${c.valid} days. Reply to this message to confirm and I will book the installation.`,
+      followup: ar ? `السلام عليكم${n}،\nهل لديكم أي استفسار بخصوص عرض السعر رقم ${c.number}؟ يسعدني تعديل العرض حسب احتياجكم.`
+        : `Hello${n},\nJust checking in on quotation ${c.number}. Do you have any questions? I am happy to adjust it to fit what you need.`,
+      invoice: ar ? `السلام عليكم${n}،\nمرفق الفاتورة رقم ${c.number} بمبلغ ${c.total} ر.ع.\nالمبلغ المتبقي: ${c.balance} ر.ع.\nشكراً لتعاملكم معنا.`
+        : `Hello${n},\nPlease find invoice ${c.number} for ${c.total} OMR attached.\nBalance due: ${c.balance} OMR\nThank you for your business.`,
+      reminder: ar ? `السلام عليكم${n}،\nتذكير ودي بخصوص الفاتورة رقم ${c.number} بتاريخ ${c.date}.\nالمبلغ المتبقي: ${c.balance} ر.ع.\nشكراً لكم.`
+        : `Hello${n},\nA friendly reminder about invoice ${c.number} dated ${c.date}.\nBalance due: ${c.balance} OMR\nThank you.`,
+      receipt: ar ? `السلام عليكم${n}،\nتم استلام مبلغ ${c.paid} ر.ع. عن الفاتورة رقم ${c.number}. شكراً لكم.`
+        : `Hello${n},\nPayment of ${c.paid} OMR received for invoice ${c.number}. Thank you.`,
+      order: `Hi, please prepare this order:\n${(c.parts || []).map((p, i) => `${i + 1}. ${p.model} × ${p.qty}`).join('\n')}\nPlease confirm availability and the total with VAT.`,
+      prices: `Hi, please send your current prices (+VAT) and availability for:\n${(c.models || []).map((m, i) => `${i + 1}. ${m}`).join('\n')}`,
+    };
+    return T[kind] || '';
+  }
+
+  // ---- landing page content ----
+  // Website cards for single cameras. Features come from the product names and Hikvision datasheets; a product's own site fields override these.
+  const CAM_SITE = {
+    'DS-2CD1023G3-LIU': { order: 1, kind: 'bullet', name: '2MP Bullet', nameAr: 'كاميرا بوليت 2 ميجابكسل', features: ['2MP Full HD picture', 'Night vision', 'Built-in microphone', 'Made for outdoors'], featuresAr: ['صورة 2 ميجابكسل Full HD', 'رؤية ليلية', 'ميكروفون مدمج', 'مصممة للخارج'] },
+    'DS-2CD1123G3-LIU': { order: 2, kind: 'dome', name: '2MP Indoor Dome', nameAr: 'كاميرا قبة داخلية 2 ميجابكسل', features: ['2MP Full HD picture', 'Night vision', 'Built-in microphone', 'Small and neat for indoors'], featuresAr: ['صورة 2 ميجابكسل Full HD', 'رؤية ليلية', 'ميكروفون مدمج', 'صغيرة وأنيقة للداخل'] },
+    'DS-2CD1043G2-LIU': { order: 3, kind: 'bullet', name: '4MP Bullet', nameAr: 'كاميرا بوليت 4 ميجابكسل', features: ['4MP picture', 'Night vision with white light or infrared', 'Built-in microphone', '98° wide view (2.8 mm lens)'], featuresAr: ['صورة 4 ميجابكسل', 'رؤية ليلية بضوء أبيض أو أشعة تحت حمراء', 'ميكروفون مدمج', 'زاوية رؤية 98° (عدسة 2.8 مم)'] },
+    'DS-2CD1347G3H-LIU': { order: 4, kind: 'turret', name: '4MP ColorVu Turret', nameAr: 'كاميرا ColorVu برجية 4 ميجابكسل', features: ['4MP picture', 'Color video at night (ColorVu 3.0)', 'Person and vehicle alerts', 'Built-in microphone'], featuresAr: ['صورة 4 ميجابكسل', 'تصوير ملوّن في الليل (ColorVu 3.0)', 'تنبيهات للأشخاص والمركبات', 'ميكروفون مدمج'] },
+    'DS-2CD2347G3-LI2UY': { order: 5, kind: 'turret', name: '4MP Pro ColorVu Turret', nameAr: 'كاميرا ColorVu برو 4 ميجابكسل', features: ['4MP picture with a bright F1.0 lens', 'Color video at night', 'Person and vehicle alerts', '111° wide view (2.8 mm lens)'], featuresAr: ['صورة 4 ميجابكسل بعدسة F1.0', 'تصوير ملوّن في الليل', 'تنبيهات للأشخاص والمركبات', 'زاوية رؤية 111° (عدسة 2.8 مم)'] },
+    'DS-2CD2347G3-LIS2UY/SL': { order: 6, kind: 'turret-sl', name: '4MP Turret with Siren Light', nameAr: 'كاميرا برجية 4 ميجابكسل مع ضوء تحذير', features: ['4MP color video at night', 'Flashing light and voice warning', 'Talk through the camera from your phone', '111° wide view (2.8 mm lens)'], featuresAr: ['تصوير ملوّن 4 ميجابكسل في الليل', 'ضوء وامض وتحذير صوتي', 'تحدث عبر الكاميرا من هاتفك', 'زاوية رؤية 111° (عدسة 2.8 مم)'] },
+    'DS-2CD2087G2H-LIU': { order: 7, kind: 'bullet-4k', name: '8MP 4K ColorVu Bullet', nameAr: 'كاميرا بوليت ColorVu بدقة 4K', features: ['8MP 4K picture', 'Color video at night', '105° wide view (2.8 mm lens)', 'Built-in microphone'], featuresAr: ['صورة 8 ميجابكسل 4K', 'تصوير ملوّن في الليل', 'زاوية رؤية 105° (عدسة 2.8 مم)', 'ميكروفون مدمج'] },
+    'TAPO-C210': { order: 20, group: 'wifi', kind: 'indoor-pt', name: 'Indoor Pan-Tilt Wi-Fi 3MP', nameAr: 'كاميرا داخلية متحركة واي فاي 3 ميجابكسل', features: ['Turns 360° from the phone app', 'Night vision', 'Two-way talk', 'No recorder needed'], featuresAr: ['تدور 360° من تطبيق الهاتف', 'رؤية ليلية', 'تحدث في الاتجاهين', 'لا تحتاج جهاز تسجيل'] },
+    'TAPO-C220': { order: 21, group: 'wifi', kind: 'indoor-pt', name: 'Indoor Pan-Tilt Wi-Fi 2.5K', nameAr: 'كاميرا داخلية متحركة واي فاي 2.5K', features: ['Sharper 2.5K picture', 'Follows people as they move', 'Two-way talk', 'No recorder needed'], featuresAr: ['صورة أوضح 2.5K', 'تتبع حركة الأشخاص', 'تحدث في الاتجاهين', 'لا تحتاج جهاز تسجيل'] },
+    'TAPO-C250': { order: 22, group: 'wifi', kind: 'indoor-pt', name: 'Indoor Pan-Tilt Wi-Fi 4MP', nameAr: 'كاميرا داخلية متحركة واي فاي 4 ميجابكسل', features: ['4MP picture', 'Follows people as they move', 'Two-way talk', 'Good for majlis, shop or baby room'], featuresAr: ['صورة 4 ميجابكسل', 'تتبع حركة الأشخاص', 'تحدث في الاتجاهين', 'مناسبة للمجلس أو المحل أو غرفة الطفل'] },
+    'TAPO-C520WS': { order: 23, group: 'wifi', kind: 'pt', name: 'Outdoor Pan-Tilt Wi-Fi 2K', nameAr: 'كاميرا خارجية متحركة واي فاي 2K', features: ['Turns 360° to watch the whole yard', 'Color night vision with spotlight', 'Two-way talk and alarm', 'Weatherproof'], featuresAr: ['تدور 360° لمراقبة الحوش كاملاً', 'رؤية ليلية ملوّنة مع كشاف', 'تحدث في الاتجاهين وإنذار', 'مقاومة للعوامل الجوية'] },
+    'EZVIZ-H8C-PRO-4K': { order: 24, group: 'wifi', kind: 'pt', name: 'Outdoor Pan-Tilt Wi-Fi 4K', nameAr: 'كاميرا خارجية متحركة واي فاي 4K', features: ['Sharp 4K picture', 'Turns 360° from the app', 'Color night vision', 'Two-way talk'], featuresAr: ['صورة 4K واضحة', 'تدور 360° من التطبيق', 'رؤية ليلية ملوّنة', 'تحدث في الاتجاهين'] },
+    'EZVIZ-H9C-3K': { order: 25, group: 'wifi', kind: 'pt2', name: 'Dual-Lens Outdoor Wi-Fi 3K', nameAr: 'كاميرا خارجية بعدستين واي فاي 3K', features: ['Two lenses: wide view and moving view at once', 'Color night vision', 'Two-way talk', 'Weatherproof'], featuresAr: ['عدستان: رؤية واسعة ورؤية متحركة معاً', 'رؤية ليلية ملوّنة', 'تحدث في الاتجاهين', 'مقاومة للعوامل الجوية'] },
+    'TAPO-C645D-KIT': { order: 26, group: 'wifi', kind: 'solar', name: 'Solar Battery Camera Kit', nameAr: 'كاميرا بالطاقة الشمسية مع بطارية', features: ['Solar panel and battery, no power cable', 'Turns to follow movement', 'Works anywhere your Wi-Fi reaches', 'Good for gates, sheds and farms'], featuresAr: ['لوح شمسي وبطارية بدون كابل كهرباء', 'تتحرك لتتبع الحركة', 'تعمل أينما وصل الواي فاي', 'مناسبة للبوابات والمخازن والمزارع'] },
+  };
+  function siteCameras(S) {
+    const s = S.settings || {}, fee = s.installFee ?? 6;
+    return (S.products || []).filter(p => p.category === 'camera' || p.category === 'wifi').map(p => {
+      const d = CAM_SITE[p.model] || {}, show = p.showOnSite ?? !!CAM_SITE[p.model];
+      if (!show) return null;
+      return { model: p.model, group: d.group || (p.category === 'wifi' ? 'wifi' : 'wired'), order: p.siteOrder ?? d.order ?? 99, kind: p.siteKind || d.kind || 'bullet', name: p.siteName || d.name || p.name || p.model, nameAr: p.siteNameAr || d.nameAr || p.siteName || d.name || p.name || p.model,
+        features: p.siteFeatures || d.features || [], featuresAr: p.siteFeaturesAr || d.featuresAr || p.siteFeatures || d.features || [], photo: p.photo || '', price: Math.ceil(sellPrice(p, s) + fee) };
+    }).filter(Boolean).sort((a, b) => a.price - b.price || a.order - b.order);
+  }
+
+  // Ready-made non-camera packages for the website. Each line is [model, qty]; the price follows the price book.
+  const SOLUTIONS = [
+    { id: 'door-2wire', group: 'door', order: 1, name: 'Video Doorbell Intercom', nameAr: 'جرس باب بالفيديو', tag: 'See and talk to whoever is at the gate. Uses the old bell wire, so no new cables.', tagAr: 'شاهد وتحدث مع من عند البوابة. يستخدم سلك الجرس القديم بدون كابلات جديدة.',
+      features: ['Door station with camera', 'Indoor screen', 'Uses your existing 2-wire bell cable', 'Installed and tested'], featuresAr: ['وحدة باب بكاميرا', 'شاشة داخلية', 'يستخدم سلك الجرس الحالي', 'تركيب وتجربة'], items: [['DS-KIS203T', 1]], labour: 10 },
+    { id: 'door-ip', group: 'door', order: 2, name: 'Smart Gate Intercom', nameAr: 'إنتركم البوابة الذكي', tag: 'Video intercom for villas, with an indoor touch screen.', tagAr: 'إنتركم فيديو للفلل مع شاشة داخلية تعمل باللمس.',
+      features: ['HD door station with camera', '7-inch indoor screen', 'Open the gate lock from the screen', 'Add more indoor screens later'], featuresAr: ['وحدة باب بكاميرا عالية الدقة', 'شاشة داخلية 7 بوصة', 'فتح قفل البوابة من الشاشة', 'إمكانية إضافة شاشات لاحقاً'], items: [['DS-KIS611S', 1]], labour: 15 },
+    { id: 'gate-card', group: 'access', order: 3, name: 'Door Lock with Card and PIN', nameAr: 'قفل باب بالبطاقة والرقم السري', tag: 'Staff and family open the door with a card or code. No more copying keys.', tagAr: 'يفتح الموظفون والعائلة الباب ببطاقة أو رقم سري بدون نسخ مفاتيح.',
+      features: ['Card and PIN reader', '280 kg magnetic lock', 'Exit button inside', 'Backup battery keeps it working in a power cut'], featuresAr: ['قارئ بطاقة ورقم سري', 'قفل مغناطيسي 280 كجم', 'زر خروج من الداخل', 'بطارية احتياطية تعمل عند انقطاع الكهرباء'],
+      items: [['DS-K1T809MX', 1], ['MAGLOCK-280', 1], ['MAGLOCK-BRACKET', 1], ['EXIT-BUTTON', 1], ['ACCESS-PSU-12V', 1], ['BATTERY-12V7AH', 1]], labour: 15 },
+    { id: 'gate-face', group: 'access', order: 4, name: 'Face Recognition Door', nameAr: 'باب بالتعرف على الوجه', tag: 'The door opens for faces you register. Also works with cards.', tagAr: 'يفتح الباب للوجوه المسجلة فقط، ويعمل أيضاً بالبطاقات.',
+      features: ['Face, card and PIN', 'Keeps a record of who came in', '280 kg magnetic lock', 'Backup battery'], featuresAr: ['الوجه والبطاقة والرقم السري', 'سجل لمن دخل ومتى', 'قفل مغناطيسي 280 كجم', 'بطارية احتياطية'],
+      items: [['DS-K1T321MFWX', 1], ['MAGLOCK-280', 1], ['MAGLOCK-BRACKET', 1], ['EXIT-BUTTON', 1], ['ACCESS-PSU-12V', 1], ['BATTERY-12V7AH', 1]], labour: 15 },
+    { id: 'wifi-mesh', group: 'wifi', order: 5, name: 'Whole-Home Wi-Fi', nameAr: 'واي فاي لكامل المنزل', tag: 'Strong Wi-Fi in every room, so phones and Wi-Fi cameras stay connected.', tagAr: 'واي فاي قوي في كل غرفة حتى تبقى الهواتف والكاميرات متصلة.',
+      features: ['Wi-Fi 6 router plus 2 mesh points', 'One network name for the whole house', 'Set up and placed for best signal', 'Works with your Omantel or Ooredoo line'], featuresAr: ['راوتر واي فاي 6 ونقطتا شبكة', 'اسم شبكة واحد لكامل المنزل', 'تركيب وتوزيع لأفضل إشارة', 'يعمل مع خط عمانتل أو أوريدو'],
+      items: [['DS-3WR18X', 1], ['DS-3WRM18X', 2]], labour: 10 },
+    { id: 'wifi-ap', group: 'wifi', order: 6, name: 'Ceiling Wi-Fi Point', nameAr: 'نقطة واي فاي سقفية', tag: 'Neat ceiling Wi-Fi for a majlis, office or shop, powered through the network cable.', tagAr: 'واي فاي سقفي أنيق للمجلس أو المكتب أو المحل، يعمل عبر كابل الشبكة.',
+      features: ['Wi-Fi 6 ceiling access point', 'Many users at once', 'One cable for data and power', 'Add more points for big halls'], featuresAr: ['نقطة وصول سقفية واي فاي 6', 'يتحمل عدداً كبيراً من المستخدمين', 'كابل واحد للبيانات والكهرباء', 'إمكانية إضافة نقاط للقاعات الكبيرة'],
+      items: [['DS-3WAP622G-SI', 1], ['DS-3E0105P-E/M', 1]], labour: 10 },
+    { id: 'sound-120', group: 'sound', order: 7, name: 'Majlis and Mosque Sound', nameAr: 'نظام صوت للمجلس والمسجد', tag: 'Clear sound for prayers, talks and events, with 6 ceiling speakers.', tagAr: 'صوت واضح للصلاة والمحاضرات والمناسبات مع 6 سماعات سقفية.',
+      features: ['120 W amplifier with 6 zones', '6 ceiling speakers', 'Separate volume per area', 'Microphone quoted on request'], featuresAr: ['مضخم 120 واط بست مناطق', '6 سماعات سقفية', 'تحكم بالصوت لكل منطقة', 'الميكروفون حسب الطلب'],
+      items: [['DS-QAE0A120G1-VB6', 1], ['DS-QAE0210G1-V', 6]], labour: 25 },
+    { id: 'sound-240', group: 'sound', order: 8, name: 'Large Hall Sound', nameAr: 'نظام صوت للقاعات الكبيرة', tag: 'For bigger mosques, halls and schools.', tagAr: 'للمساجد والقاعات والمدارس الكبيرة.',
+      features: ['240 W amplifier with 6 zones', '10 ceiling speakers', 'Separate volume per area', 'Microphone quoted on request'], featuresAr: ['مضخم 240 واط بست مناطق', '10 سماعات سقفية', 'تحكم بالصوت لكل منطقة', 'الميكروفون حسب الطلب'],
+      items: [['DS-QAE0A240G1-VB6', 1], ['DS-QAE0215G1-V', 10]], labour: 40 },
+    { id: 'shop-screen', group: 'shop', order: 9, name: 'Shop Screen and Backup Power', nameAr: 'شاشة للمحل وطاقة احتياطية', tag: 'Watch your cameras at the counter and keep recording through power cuts.', tagAr: 'شاهد الكاميرات عند الكاشير واستمر بالتسجيل عند انقطاع الكهرباء.',
+      features: ['22-inch screen for the counter', '1 kVA UPS for recorder and switch', 'Add to any camera package'], featuresAr: ['شاشة 22 بوصة للكاشير', 'UPS بقدرة 1 كيلو فولت أمبير للمسجل والسويتش', 'تضاف إلى أي باقة كاميرات'],
+      items: [['MONITOR-22', 1], ['UPS-1KVA', 1]], labour: 5 },
+  ];
+  const SOL_GROUPS = { door: ['Intercom', 'الإنتركم'], access: ['Door access', 'التحكم بالدخول'], wifi: ['Wi-Fi', 'الواي فاي'], sound: ['Sound', 'الصوت'], shop: ['For shops', 'للمحلات'] };
+  function solutionLines(sol, products, s = {}) {
+    const items = [], missing = [];
+    for (const [m, q] of sol.items) { const p = findProduct(products, m); if (p) items.push(lineFor(p, q, s)); else missing.push(m); }
+    if (sol.labour) items.push({ desc: 'Professional installation, configuration and testing', qty: 1, price: r3(sol.labour), cost: 0 });
+    return { items, missing };
+  }
+  function siteSolutions(S) {
+    const s = S.settings || {}, products = S.products || [], hide = s.hideSolutions || [];
+    return SOLUTIONS.filter(x => !hide.includes(x.id)).map(x => {
+      const { items, missing } = solutionLines(x, products, s);
+      if (missing.length) return null;
+      return { id: x.id, group: x.group, groupName: SOL_GROUPS[x.group][0], groupNameAr: SOL_GROUPS[x.group][1], name: x.name, nameAr: x.nameAr, tag: x.tag, tagAr: x.tagAr, features: x.features, featuresAr: x.featuresAr, price: Math.ceil(totals({ items }).total) };
+    }).filter(Boolean);
+  }
+  // Yearly maintenance plans are price-book items whose model starts with AMC-.
+  const PLAN_SITE = {
+    'AMC-BASIC': { cams: 4, name: 'Care Basic', nameAr: 'رعاية أساسية', features: ['Up to 4 cameras', 'One visit a year: clean, check and adjust', 'Hard drive health check', 'Help by WhatsApp when the app stops working'], featuresAr: ['حتى 4 كاميرات', 'زيارة سنوية: تنظيف وفحص وضبط', 'فحص صحة قرص التخزين', 'مساعدة عبر واتساب عند توقف التطبيق'] },
+    'AMC-STANDARD': { cams: 8, name: 'Care Standard', nameAr: 'رعاية قياسية', features: ['Up to 8 cameras', 'Two visits a year', 'Hard drive and recorder check, firmware updates', 'Priority repair visits'], featuresAr: ['حتى 8 كاميرات', 'زيارتان في السنة', 'فحص القرص وجهاز التسجيل وتحديث البرامج', 'أولوية في زيارات الإصلاح'] },
+    'AMC-PLUS': { cams: 16, name: 'Care Plus', nameAr: 'رعاية بلس', features: ['Up to 16 cameras', 'Visit every 3 months', 'Full system check and report', 'Free labour on repairs (parts extra)'], featuresAr: ['حتى 16 كاميرا', 'زيارة كل 3 أشهر', 'فحص كامل للنظام مع تقرير', 'إصلاح بدون أجرة عمل (القطع على حسابك)'] },
+  };
+  function sitePlans(S) {
+    const s = S.settings || {};
+    return Object.keys(PLAN_SITE).map(m => { const p = findProduct(S.products || [], m); if (!p || p.showOnSite === false) return null; const d = PLAN_SITE[m]; return { model: m, ...d, price: Math.ceil(sellPrice(p, s)) }; }).filter(Boolean);
+  }
+
+  // Repair services: price-book items whose model starts with FIX-. Prices are labour; parts come from the price book.
+  const FIX_SITE = {
+    'FIX-VISIT': { order: 1, name: 'Visit and fault check', nameAr: 'زيارة وفحص العطل', text: 'I find what is wrong and tell you the cost before any work. Deducted if you go ahead.', textAr: 'أحدد العطل وأخبرك بالتكلفة قبل أي عمل. يُخصم المبلغ إذا تم الإصلاح.' },
+    'FIX-APP': { order: 2, name: 'Cameras not showing on the phone', nameAr: 'الكاميرات لا تظهر على الهاتف', text: 'Hik-Connect or EZVIZ app set up again on up to 3 phones.', textAr: 'إعادة ضبط تطبيق Hik-Connect أو EZVIZ على حتى 3 هواتف.' },
+    'FIX-PASSWORD': { order: 3, name: 'Forgot the recorder password', nameAr: 'نسيت كلمة مرور جهاز التسجيل', text: 'Password reset and the recorder set up again, recordings kept where possible.', textAr: 'إعادة تعيين كلمة المرور وضبط الجهاز مع الحفاظ على التسجيلات قدر الإمكان.' },
+    'FIX-CAMERA': { order: 4, name: 'Camera not working', nameAr: 'كاميرا لا تعمل', text: 'Faulty camera replaced and connected to your system. Camera priced separately.', textAr: 'استبدال الكاميرا المعطلة وربطها بالنظام. سعر الكاميرا منفصل.' },
+    'FIX-SWITCH': { order: 5, name: 'All cameras off after a power cut', nameAr: 'كل الكاميرات توقفت بعد انقطاع الكهرباء', text: 'Burnt PoE switch or power supply replaced and tested. Part priced separately.', textAr: 'استبدال سويتش أو مزود طاقة محترق وتجربته. القطعة بسعر منفصل.' },
+    'FIX-HDD': { order: 6, name: 'Not recording / storage full', nameAr: 'لا يسجّل أو التخزين ممتلئ', text: 'Hard drive checked, replaced or added, and recording schedule fixed. Drive extra.', textAr: 'فحص القرص أو استبداله أو إضافة قرص، وضبط جدول التسجيل. القرص بسعر منفصل.' },
+    'FIX-RECORDER': { order: 7, name: 'Recorder faulty or too old', nameAr: 'جهاز التسجيل معطل أو قديم', text: 'New recorder installed and all cameras moved to it. Recorder extra.', textAr: 'تركيب جهاز تسجيل جديد ونقل الكاميرات إليه. الجهاز بسعر منفصل.' },
+    'FIX-CABLE': { order: 8, name: 'Cable or connector damaged', nameAr: 'كابل أو وصلة تالفة', text: 'Per camera point. Waterproof joints outdoors.', textAr: 'لكل نقطة كاميرا. وصلات مقاومة للماء في الخارج.' },
+    'FIX-MOVE': { order: 9, name: 'Move a camera', nameAr: 'نقل كاميرا', text: 'Camera moved to a better spot, cable extended and aimed.', textAr: 'نقل الكاميرا لمكان أفضل وتمديد الكابل وضبط الاتجاه.' },
+    'FIX-CLEAN': { order: 10, name: 'Blurry or dirty picture', nameAr: 'صورة غير واضحة', text: 'All cameras cleaned, re-aimed and checked (up to 8).', textAr: 'تنظيف كل الكاميرات وضبط اتجاهها وفحصها (حتى 8).' },
+  };
+  function siteRepairs(S) {
+    const s = S.settings || {};
+    return Object.keys(FIX_SITE).map(m => { const p = findProduct(S.products || [], m); if (!p || p.showOnSite === false) return null; return { model: m, ...FIX_SITE[m], price: Math.ceil(sellPrice(p, s)) }; }).filter(Boolean).sort((a, b) => a.order - b.order);
+  }
+  function landingConfig(S) {
+    const s = S.settings || {}, biz = s.business || {};
+    const packages = (S.bundles || []).filter(b => b.showOnSite).sort((a, b) => (a.order || 0) - (b.order || 0)).map(b => ({
+      id: b.id, name: b.siteName || b.name, nameAr: b.siteNameAr || b.siteName || b.name, tag: b.tag || '', tagAr: b.tagAr || b.tag || '',
+      features: b.features || [], featuresAr: b.featuresAr || b.features || [],
+      from: Math.ceil(bundlePrice(b, 4, { hdd: 'HDD-2TB' }, S.products || [], s).total),
+      cam: (PROFILES.find(p => p.models.includes(b.camera)) || PROFILES[0]).id,
+      prices: Array.from({ length: 16 }, (_, i) => Math.ceil(bundlePrice(b, i + 1, { hdd: 'HDD-2TB' }, S.products || [], s).total)),
+    })).filter(p => p.from > 0);
+    const area = biz.area || 'Adam';
+    return { name: biz.name || 'CCTV Services', area, areaAr: biz.areaAr || (area === 'Adam' ? 'أدم' : area), email: biz.email || '', whatsapp: normalizePhone(s.whatsapp || ''), packages, cameras: siteCameras(S), solutions: siteSolutions(S), plans: sitePlans(S), repairs: siteRepairs(S) };
+  }
+
+  // ---- camera planning (top view in metres: x to the right, y towards the street side; angles clockwise from "right") ----
+  const D2R = Math.PI / 180, fnum = (v, d) => (isFinite(+v) && v !== '' && v != null ? +v : d), clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  // Lens data from Hikvision datasheets: horizontal and vertical angle, and DORI distances [detect, observe, recognize, identify] in metres.
+  const PROFILES = [
+    { id: 'pro4-28', label: '4MP Pro ColorVu G3 turret · 2.8 mm', hfov: 111.1, vfov: 57.6, dori: [61, 24, 12, 6], light: 30, models: ['DS-2CD2347G3-LI2UY', 'DS-2CD2347G3-LIS2UY/SL'], acc: { wall: 'DS-1273ZJ-140 wall bracket', corner: 'DS-1276ZJ-SUS corner mount', pole: 'DS-1275ZJ-SUS pole mount' } },
+    { id: 'pro4-4', label: '4MP Pro ColorVu G3 turret · 4 mm', hfov: 95.2, vfov: 48.3, dori: [75, 30, 15, 7], light: 30, models: [], acc: { wall: 'DS-1273ZJ-140 wall bracket', corner: 'DS-1276ZJ-SUS corner mount', pole: 'DS-1275ZJ-SUS pole mount' } },
+    { id: 'val4-28', label: '4MP Value bullet · 2.8 mm', hfov: 98, vfov: 54, dori: [63, 25, 12, 6], light: 30, models: ['DS-2CD1043G2-LIU'], acc: { wall: 'DS-1280ZJ-XS junction box' } },
+    { id: 'val4-4', label: '4MP Value bullet · 4 mm', hfov: 78, vfov: 42, dori: [78, 31, 15, 7], light: 30, models: [], acc: { wall: 'DS-1280ZJ-XS junction box' } },
+    { id: '4k-28', label: '8MP 4K ColorVu bullet · 2.8 mm', hfov: 105.1, vfov: 54.8, dori: [89, 35, 17, 8], light: 30, models: ['DS-2CD2087G2H-LIU'], acc: { wall: 'DS-1280ZJ-XS junction box', corner: 'DS-1276ZJ-SUS corner mount', pole: 'DS-1275ZJ-SUS pole mount' } },
+    { id: '4k-4', label: '8MP 4K ColorVu bullet · 4 mm', hfov: 90, vfov: 45.8, dori: [109, 43, 21, 10], light: 30, models: [], acc: { wall: 'DS-1280ZJ-XS junction box', corner: 'DS-1276ZJ-SUS corner mount', pole: 'DS-1275ZJ-SUS pole mount' } },
+    { id: 'custom', label: 'Other camera (enter its angle)', hfov: 100, vfov: 0, dori: null, light: 30, models: [], acc: {} },
+  ];
+  const HRES = { 2: 1920, 4: 2560, 5: 2960, 8: 3840 };
+  const viewWidth = (hfov, d) => 2 * d * Math.tan(clamp(hfov, 5, 170) * D2R / 2);
+  const vfovFrom = hfov => 2 * Math.atan(Math.tan(clamp(hfov, 5, 170) * D2R / 2) * 9 / 16) / D2R;
+  const doriFrom = (mp, hfov) => [25, 62.5, 125, 250].map(p => Math.round(10 * (HRES[mp] || 2560) / (p * 2 * Math.tan(clamp(hfov, 5, 170) * D2R / 2))) / 10);
+  const doriAt = (dori, d) => (d <= dori[3] ? 'Identify' : d <= dori[2] ? 'Recognize' : d <= dori[1] ? 'Observe' : d <= dori[0] ? 'Detect' : 'Too far');
+  const ppmAt = (dori, d) => (d > 0 ? 25 * dori[0] / d : Infinity);
+  function camSpec(c) {
+    const p = PROFILES.find(x => x.id === c.profile) || PROFILES[0], custom = p.id === 'custom';
+    const hfov = custom ? clamp(fnum(c.hfov, 100), 10, 170) : p.hfov;
+    return { profile: p, hfov, vfov: custom ? vfovFrom(hfov) : p.vfov, dori: custom ? doriFrom(fnum(c.mp, 4), hfov) : p.dori, light: clamp(fnum(c.light, p.light), 3, 150),
+      x: fnum(c.x, 0), y: fnum(c.y, 0), dir: ((fnum(c.dir, 0) % 360) + 360) % 360, h: clamp(fnum(c.h, 3), 0.5, 15), aim: clamp(fnum(c.aim, 8), 0.5, 150), mount: c.mount || 'wall', label: c.label || '' };
+  }
+  function sideView(h, aim, vfov) {
+    const tilt = Math.atan2(h, aim) / D2R, lo = tilt + vfov / 2, hi = tilt - vfov / 2;
+    return { tilt, near: lo >= 89.5 ? 0 : h / Math.tan(lo * D2R), far: hi <= 0.5 ? Infinity : h / Math.tan(hi * D2R), face: Math.max(0, Math.atan2(h - 1.6, aim) / D2R) };
+  }
+  function normSite(p) {
+    const w = clamp(fnum(p.w, 20), 3, 300), d = clamp(fnum(p.d, 25), 3, 300), b = p.b || {};
+    const bw = clamp(fnum(b.w, 10), 1, w), bd = clamp(fnum(b.d, 12), 1, d);
+    return { w, d, buildings: b.on === false ? [] : [{ x: clamp(fnum(b.x, 5), 0, w - bw), y: clamp(fnum(b.y, 6), 0, d - bd), w: bw, d: bd }] };
+  }
+  function rayLen(x, y, a, site, max) {
+    const dx = Math.cos(a), dy = Math.sin(a); let t = max;
+    if (dx > 1e-9) t = Math.min(t, (site.w - x) / dx); else if (dx < -1e-9) t = Math.min(t, -x / dx);
+    if (dy > 1e-9) t = Math.min(t, (site.d - y) / dy); else if (dy < -1e-9) t = Math.min(t, -y / dy);
+    t = Math.max(0, t);
+    if (site.grid) return gridRay(x, y, dx, dy, t, site.grid);
+    for (const b of site.buildings || []) {
+      const e = 1e-6; let t0 = 0, t1 = t, hit = true;
+      for (const [p, d, lo, hi] of [[x, dx, b.x + e, b.x + b.w - e], [y, dy, b.y + e, b.y + b.d - e]]) {
+        if (Math.abs(d) < 1e-12) { if (p < lo || p > hi) { hit = false; break; } }
+        else { let a1 = (lo - p) / d, a2 = (hi - p) / d; if (a1 > a2) [a1, a2] = [a2, a1]; t0 = Math.max(t0, a1); t1 = Math.min(t1, a2); if (t0 > t1) { hit = false; break; } }
+      }
+      if (hit) t = Math.min(t, t0);
+    }
+    return t;
+  }
+  // Walls read from a floor plan: step along the ray until a wall cell. A camera dropped onto a wall may start inside it.
+  function gridRay(x, y, dx, dy, t, g) {
+    const st = g.cell * 0.4; let inWall = true;
+    for (let s = 0; s <= t; s += st) {
+      const cx = Math.floor((x + dx * s) / g.cell), cy = Math.floor((y + dy * s) / g.cell);
+      if (cx < 0 || cy < 0 || cx >= g.cols || cy >= g.rows) return Math.max(0, s - st);
+      if (g.wall[cy * g.cols + cx]) { if (inWall && s < g.cell * 1.3) continue; return Math.max(0, s - st); }
+      inWall = false;
+    }
+    return t;
+  }
+  function seesPoint(c, x, y, site) {
+    const dx = x - c.x, dy = y - c.y, dist = Math.hypot(dx, dy); if (dist > c.light) return false;
+    let da = Math.abs(Math.atan2(dy, dx) / D2R - c.dir) % 360; if (da > 180) da = 360 - da; if (da > c.hfov / 2) return false;
+    return rayLen(c.x, c.y, Math.atan2(dy, dx), site, dist) >= dist - 1e-6;
+  }
+  function coveragePoly(c, site, r, step = 3) {
+    const pts = [[c.x, c.y]], a0 = c.dir - c.hfov / 2, n = Math.max(2, Math.ceil(c.hfov / step));
+    for (let i = 0; i <= n; i++) { const a = (a0 + c.hfov * i / n) * D2R, t = rayLen(c.x, c.y, a, site, r); pts.push([c.x + Math.cos(a) * t, c.y + Math.sin(a) * t]); }
+    return pts;
+  }
+  function coveredFraction(site, cams, cell) {
+    if (site.grid) {
+      const g = site.grid; let open = 0, cov = 0;
+      for (let k = 0; k < g.target.length; k++) if (g.target[k]) { open++; const x = (k % g.cols + 0.5) * g.cell, y = (Math.floor(k / g.cols) + 0.5) * g.cell; if (cams.some(c => seesPoint(c, x, y, site))) cov++; }
+      return { open, covered: cov, pct: open ? Math.round(100 * cov / open) : 0 };
+    }
+    cell = cell || Math.max(0.5, Math.sqrt(site.w * site.d / 2500)); let open = 0, cov = 0;
+    for (let y = cell / 2; y < site.d; y += cell) for (let x = cell / 2; x < site.w; x += cell) {
+      if ((site.buildings || []).some(b => x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.d)) continue;
+      open++;
+      for (const c of cams) {
+        const dx = x - c.x, dy = y - c.y, dist = Math.hypot(dx, dy); if (dist > c.light) continue;
+        let da = Math.abs(Math.atan2(dy, dx) / D2R - c.dir) % 360; if (da > 180) da = 360 - da; if (da > c.hfov / 2) continue;
+        if (rayLen(c.x, c.y, Math.atan2(dy, dx), site, dist) >= dist - 1e-6) { cov++; break; }
+      }
+    }
+    return { open, covered: cov, pct: open ? Math.round(100 * cov / open) : 0 };
+  }
+  const cableRun = (c, rec) => Math.ceil((Math.abs(c.x - rec.x) + Math.abs(c.y - rec.y) + c.h + 3) * 1.15);
+  function snapToWall(x, y, site) {
+    let best = null;
+    const seg = (x1, y1, x2, y2, nx, ny, building) => {
+      const L = Math.hypot(x2 - x1, y2 - y1), t = clamp(((x - x1) * (x2 - x1) + (y - y1) * (y2 - y1)) / (L * L), 0, 1), px = x1 + (x2 - x1) * t, py = y1 + (y2 - y1) * t, dist = Math.hypot(x - px, y - py);
+      if (!best || dist < best.dist) {
+        const end = building && (t * L < 0.8 || (1 - t) * L < 0.8), cx = t < 0.5 ? x1 : x2, cy = t < 0.5 ? y1 : y2;
+        best = end ? { dist, x: cx, y: cy, corner: true, building } : { dist, x: px, y: py, dir: Math.atan2(ny, nx) / D2R, building };
+      }
+    };
+    for (const b of site.buildings || []) { seg(b.x, b.y, b.x + b.w, b.y, 0, -1, b); seg(b.x + b.w, b.y, b.x + b.w, b.y + b.d, 1, 0, b); seg(b.x + b.w, b.y + b.d, b.x, b.y + b.d, 0, 1, b); seg(b.x, b.y + b.d, b.x, b.y, -1, 0, b); }
+    seg(0, 0, site.w, 0, 0, 1); seg(site.w, 0, site.w, site.d, -1, 0); seg(site.w, site.d, 0, site.d, 0, -1); seg(0, site.d, 0, 0, 1, 0);
+    if (best.corner) { const b = best.building; best.dir = Math.atan2(best.y - (b.y + b.d / 2), best.x - (b.x + b.w / 2)) / D2R; }
+    return { x: Math.round(best.x * 100) / 100, y: Math.round(best.y * 100) / 100, dir: Math.round(((best.dir % 360) + 360) % 360), mount: best.corner ? 'corner' : 'wall' };
+  }
+  // Each camera sits on a house corner and looks along one wall, so the cameras also watch each other.
+  function suggestLayout(site, n, hfov) {
+    const b = (site.buildings || [])[0], off = hfov / 2 - 5;
+    const spots = b ? [[b.x + b.w, b.y + b.d, 180, 'Front'], [b.x, b.y, 0, 'Back'], [b.x + b.w, b.y, 90, 'Right side'], [b.x, b.y + b.d, 270, 'Left side']]
+      : [[0, site.d, 315 + off, 'Front left'], [site.w, 0, 135 + off, 'Back right'], [site.w, site.d, 225 + off, 'Front right'], [0, 0, 45 + off, 'Back left']];
+    return spots.slice(0, clamp(n, 1, 4)).map(([x, y, wall, label]) => ({ x, y, dir: Math.round((((wall - off) % 360) + 360) % 360), label, mount: 'corner' }));
+  }
+
+  return { r3, money, esc, ymd, parseYmd, days, longDate, shortDate, toLatinDigits, docId, newId, landed, roundUp, sellPrice, totals, nextNumber, findProduct, itemDesc, lineFor, bundleItems, bundlePrice, parsePrices, parseWebsiteLead, normalizePhone, waLink, todos, monthStats, msg, landingConfig, siteCameras, CAM_SITE, SOLUTIONS, SOL_GROUPS, solutionLines, siteSolutions, PLAN_SITE, sitePlans, FIX_SITE, siteRepairs, PROFILES, viewWidth, vfovFrom, doriFrom, doriAt, ppmAt, camSpec, sideView, normSite, rayLen, coveragePoly, coveredFraction, cableRun, snapToWall, suggestLayout, fnum, clamp, seesPoint };
+})();
+if (typeof module !== 'undefined') module.exports = Core;
+
+// Reads a floor plan picture on the device (nothing is uploaded), finds the walls, and places cameras automatically.
+const Floor = (() => {
+  const C = typeof Core !== 'undefined' ? Core : require('./core.js');
+  const D2R = Math.PI / 180;
+  const PRESETS = [['auto', 'Automatic'], ['light', 'Light: thin walls'], ['medium', 'Medium'], ['strong', 'Strong: removes more text and furniture'], ['double', 'Walls drawn as two lines']];
+  const OPS = { light: [0, 1], medium: [1, 1], strong: [1, 2], double: [3, 1] }; // [join gaps, remove thin lines], in pixels
+  const COVER = [['out', 'Around the outside'], ['in', 'Inside the rooms'], ['all', 'Inside and outside']];
+
+  // ---- black-and-white image operations on 0/1 masks ----
+  function otsu(g) {
+    const h = new Float64Array(256); for (let i = 0; i < g.length; i++) h[g[i]]++;
+    let sum = 0; for (let i = 0; i < 256; i++) sum += i * h[i];
+    let sB = 0, wB = 0, best = -1, th = 128;
+    for (let t = 0; t < 256; t++) { wB += h[t]; if (!wB) continue; const wF = g.length - wB; if (!wF) break; sB += t * h[t]; const d = sB / wB - (sum - sB) / wF, v = wB * wF * d * d; if (v > best) { best = v; th = t; } }
+    return th;
+  }
+  function dilate(m, w, h, r) {
+    if (r <= 0) return m.slice();
+    const a = new Uint8Array(w * h), b = new Uint8Array(w * h), p = new Int32Array(Math.max(w, h) + 1);
+    for (let y = 0; y < h; y++) { const o = y * w; for (let x = 0; x < w; x++) p[x + 1] = p[x] + m[o + x]; for (let x = 0; x < w; x++) a[o + x] = p[Math.min(w, x + r + 1)] - p[Math.max(0, x - r)] > 0 ? 1 : 0; }
+    for (let x = 0; x < w; x++) { for (let y = 0; y < h; y++) p[y + 1] = p[y] + a[y * w + x]; for (let y = 0; y < h; y++) b[y * w + x] = p[Math.min(h, y + r + 1)] - p[Math.max(0, y - r)] > 0 ? 1 : 0; }
+    return b;
+  }
+  // Squared distance in pixels to the nearest set pixel (Felzenszwalb and Huttenlocher).
+  function distSq(m, w, h) {
+    const INF = 1e12, f = new Float64Array(Math.max(w, h)), d = new Float64Array(Math.max(w, h)), v = new Int32Array(Math.max(w, h)), z = new Float64Array(Math.max(w, h) + 1), out = new Float64Array(w * h);
+    const pass = n => { let k = 0; v[0] = 0; z[0] = -INF; z[1] = INF;
+      for (let q = 1; q < n; q++) { let s; while (true) { s = ((f[q] + q * q) - (f[v[k]] + v[k] * v[k])) / (2 * q - 2 * v[k]); if (s <= z[k]) { k--; if (k < 0) { k = 0; break; } } else break; } k++; v[k] = q; z[k] = s; z[k + 1] = INF; }
+      k = 0; for (let q = 0; q < n; q++) { while (z[k + 1] < q) k++; d[q] = (q - v[k]) * (q - v[k]) + f[v[k]]; } };
+    for (let x = 0; x < w; x++) { for (let y = 0; y < h; y++) f[y] = m[y * w + x] ? 0 : INF; pass(h); for (let y = 0; y < h; y++) out[y * w + x] = d[y]; }
+    for (let y = 0; y < h; y++) { for (let x = 0; x < w; x++) f[x] = out[y * w + x]; pass(w); for (let x = 0; x < w; x++) out[y * w + x] = d[x]; }
+    return out;
+  }
+  const flip = m => { const o = new Uint8Array(m.length); for (let i = 0; i < m.length; i++) o[i] = 1 - m[i]; return o; };
+  const erode = (m, w, h, r) => (r <= 0 ? m.slice() : flip(dilate(flip(m), w, h, r)));
+  // Keep the wall network; drop text, dimension marks, furniture and a sheet frame around the drawing.
+  function keepMain(m, w, h, frame) {
+    const lab = new Int32Array(w * h).fill(-1), st = new Int32Array(w * h), comps = [];
+    for (let i = 0; i < m.length; i++) {
+      if (!m[i] || lab[i] >= 0) continue;
+      const id = comps.length, c = { n: 0, x0: w, y0: h, x1: 0, y1: 0 }; let sp = 0; st[sp++] = i; lab[i] = id;
+      while (sp) {
+        const k = st[--sp], x = k % w, y = (k - x) / w; c.n++;
+        if (x < c.x0) c.x0 = x; if (x > c.x1) c.x1 = x; if (y < c.y0) c.y0 = y; if (y > c.y1) c.y1 = y;
+        for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+          const nx = x + dx, ny = y + dy; if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
+          const q = ny * w + nx; if (m[q] && lab[q] < 0) { lab[q] = id; st[sp++] = q; }
+        }
+      }
+      comps.push(c);
+    }
+    const isFrame = c => frame && c.x0 <= frame.x0 + frame.tol && c.y0 <= frame.y0 + frame.tol && c.x1 >= frame.x1 - frame.tol && c.y1 >= frame.y1 - frame.tol && c.n < 0.06 * (c.x1 - c.x0 + 1) * (c.y1 - c.y0 + 1);
+    const real = comps.map(c => !isFrame(c)), big = Math.max(0, ...comps.filter((c, i) => real[i]).map(c => c.n)), L = Math.max(w, h);
+    const keep = comps.map((c, i) => real[i] && (c.n >= 0.12 * big || Math.max(c.x1 - c.x0, c.y1 - c.y0) >= 0.3 * L));
+    const out = new Uint8Array(w * h); for (let i = 0; i < m.length; i++) if (m[i] && keep[lab[i]]) out[i] = 1;
+    return out;
+  }
+  function bbox(m, w, h) {
+    let x0 = w, y0 = h, x1 = -1, y1 = -1;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (m[y * w + x]) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    return x1 < 0 ? null : { x0, y0, x1, y1, w: x1 - x0 + 1, h: y1 - y0 + 1 };
+  }
+  function wallsFrom(gray, w, h, preset, frame) {
+    const n = w * h, th = otsu(gray), dark = new Uint8Array(n); let cnt = 0;
+    for (let i = 0; i < n; i++) if (gray[i] <= th) { dark[i] = 1; cnt++; }
+    if (cnt > n * 0.5) for (let i = 0; i < n; i++) dark[i] ^= 1;   // light lines on a dark background
+    const [c, o] = OPS[preset] || OPS.medium;
+    let m = c ? erode(dilate(dark, w, h, c), w, h, c) : dark;
+    if (o) m = dilate(erode(m, w, h, o), w, h, o);
+    return keepMain(m, w, h, frame);
+  }
+  // Inside = enclosed by walls once gaps up to about 2 m (doors, windows) are sealed. Outside ring = open ground within 6 m of the walls.
+  function regions(wall, w, h, mPerPx) {
+    const n = w * h, g = Math.max(2, Math.round(1.05 / mPerPx)), sealed = dilate(wall, w, h, g), out = new Uint8Array(n), st = new Int32Array(n); let sp = 0;
+    const seed = k => { if (!sealed[k] && !out[k]) { out[k] = 1; st[sp++] = k; } };
+    for (let x = 0; x < w; x++) { seed(x); seed((h - 1) * w + x); }
+    for (let y = 0; y < h; y++) { seed(y * w); seed(y * w + w - 1); }
+    while (sp) { const k = st[--sp], x = k % w; if (x > 0) seed(k - 1); if (x < w - 1) seed(k + 1); if (k >= w) seed(k - w); if (k < n - w) seed(k + w); }
+    const outside = dilate(out, w, h, g), inside = new Uint8Array(n), solid = new Uint8Array(n); let inCount = 0;
+    for (let i = 0; i < n; i++) { if (!wall[i] && !outside[i]) { inside[i] = 1; inCount++; } solid[i] = wall[i] | inside[i]; }
+    const dist = distSq(solid, w, h), r2 = (6 / mPerPx) ** 2, ring = new Uint8Array(n); let ringCount = 0;
+    for (let i = 0; i < n; i++) if (!solid[i] && dist[i] <= r2) { ring[i] = 1; ringCount++; }
+    return { inside, ring, inCount, ringCount };
+  }
+  function analyze(gray, w, h, opts = {}) {
+    const longM = C.clamp(C.fnum(opts.longM, 20), 2, 400), list = !opts.preset || opts.preset === 'auto' ? ['light', 'medium', 'double'] : [opts.preset];
+    let best = null;
+    for (const preset of list) {
+      const wall = wallsFrom(gray, w, h, preset, opts.frame), bb = bbox(wall, w, h); if (!bb || Math.max(bb.w, bb.h) < 20) continue;
+      const mPerPx = longM / Math.max(bb.w, bb.h), reg = regions(wall, w, h, mPerPx);
+      if (!best || reg.inCount > best.inCount * 1.1) best = { w, h, wall, bbox: bb, mPerPx, preset, ...reg };
+    }
+    return best;
+  }
+  function toSite(an, cover) {
+    const { w, h, mPerPx } = an, longM = Math.max(w, h) * mPerPx, cellM = Math.max(0.2, longM / 150), cpx = cellM / mPerPx;
+    const cols = Math.ceil(w / cpx), rows = Math.ceil(h / cpx), N = cols * rows, wc = new Uint16Array(N), tc = new Uint16Array(N), tot = new Uint16Array(N);
+    const tgt = cover === 'in' ? an.inside : cover === 'all' ? null : an.ring;
+    for (let y = 0; y < h; y++) { const cy = Math.floor(y / cpx) * cols; for (let x = 0; x < w; x++) { const k = cy + Math.floor(x / cpx), i = y * w + x; tot[k]++; if (an.wall[i]) wc[k]++; else if (tgt ? tgt[i] : an.inside[i] || an.ring[i]) tc[k]++; } }
+    const wall = new Uint8Array(N), target = new Uint8Array(N);
+    // Indoors, anything outside the house counts as solid, so views stop at the outer walls instead of escaping through windows.
+    for (let k = 0; k < N; k++) { if (wc[k]) wall[k] = 1; else if (tc[k] * 2 >= tot[k] && tot[k]) target[k] = 1; else if (cover === 'in' && tot[k]) wall[k] = 1; }
+    return { w: w * mPerPx, d: h * mPerPx, buildings: [], grid: { cols, rows, cell: cellM, wall, target } };
+  }
+  // Free cells touching a wall, with the direction pointing away from it.
+  function wallSpots(g) {
+    const out = [];
+    for (let j = 0; j < g.rows; j++) for (let i = 0; i < g.cols; i++) {
+      const k = j * g.cols + i; if (g.wall[k]) continue;
+      let touch = false, nx = 0, ny = 0;
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        if (!dx && !dy) continue; const x = i + dx, y = j + dy; if (x < 0 || y < 0 || x >= g.cols || y >= g.rows) continue;
+        if (g.wall[y * g.cols + x]) { nx -= dx; ny -= dy; if (!dx || !dy) touch = true; }
+      }
+      if (touch && Math.hypot(nx, ny) > 0.5) out.push({ i, j, nx, ny });
+    }
+    return out;
+  }
+  function optimize(site, spec, opts = {}) {
+    const g = site.grid, maxN = C.clamp(opts.maxN || 8, 1, 16), goal = opts.goal || 0.9, R = Math.max(1, Math.min(spec.range, spec.light)), hfov = spec.hfov;
+    let T = 0; for (let k = 0; k < g.target.length; k++) T += g.target[k];
+    if (!T) return { cams: [], pct: 0, target: 0 };
+    let spots = wallSpots(g); const lim = 900; if (spots.length > lim) { const k = spots.length / lim; spots = Array.from({ length: lim }, (_, i) => spots[Math.floor(i * k)]); }
+    const stamp = new Int32Array(g.cols * g.rows).fill(-1), sets = [], st = g.cell * 0.5, rays = Math.ceil(hfov / 1.5) + 1;
+    for (const p of spots) {
+      const base = Math.atan2(p.ny, p.nx) / D2R, len = Math.hypot(p.nx, p.ny), x0 = (p.i + 0.5 - 0.35 * p.nx / len) * g.cell, y0 = (p.j + 0.5 - 0.35 * p.ny / len) * g.cell;
+      for (const dir of [base, base + 25, base - 25, base + 50, base - 50]) {
+        const id = sets.length, cells = [];
+        for (let r = 0; r < rays; r++) {
+          const a = (dir - hfov / 2 + hfov * r / (rays - 1)) * D2R, ca = Math.cos(a), sa = Math.sin(a);
+          for (let s = st; s <= R; s += st) {
+            const cx = Math.floor((x0 + ca * s) / g.cell), cy = Math.floor((y0 + sa * s) / g.cell);
+            if (cx < 0 || cy < 0 || cx >= g.cols || cy >= g.rows) break;
+            const k = cy * g.cols + cx; if (g.wall[k]) break;
+            if (g.target[k] && stamp[k] !== id) { stamp[k] = id; cells.push(k); }
+          }
+        }
+        if (cells.length) sets.push({ x: x0, y: y0, dir: ((Math.round(dir) % 360) + 360) % 360, cells: Int32Array.from(cells) });
+      }
+    }
+    const covered = new Uint8Array(g.cols * g.rows), cams = []; let have = 0;
+    while (cams.length < maxN && have < goal * T) {
+      let best = null, gain = 0;
+      for (const s of sets) { let n = 0; for (const k of s.cells) n += 1 - covered[k]; if (n > gain) { gain = n; best = s; } }
+      if (!best || gain < Math.max(3, T * (opts.minGain || 0.04))) break; // stop when one more camera adds little
+      for (const k of best.cells) if (!covered[k]) { covered[k] = 1; have++; }
+      cams.push({ x: Math.round(best.x * 100) / 100, y: Math.round(best.y * 100) / 100, dir: best.dir, mount: 'wall' });
+    }
+    return { cams, pct: Math.round(100 * have / T), target: T };
+  }
+  // Outside, the last few percent are the far corners of the yard, so stop sooner than inside.
+  function autoPlan(site, profileId, cover, maxN) {
+    const sp = C.camSpec({ profile: profileId });
+    return optimize(site, { hfov: sp.hfov, range: sp.dori[1], light: sp.light }, cover === 'out' ? { maxN, goal: 0.85, minGain: 0.06 } : { maxN, goal: 0.9, minGain: 0.04 });
+  }
+  function snap(site, x, y) {
+    const g = site.grid, spots = wallSpots(g); let best = null, bd = Infinity;
+    for (const p of spots) { const d = Math.hypot((p.i + 0.5) * g.cell - x, (p.j + 0.5) * g.cell - y); if (d < bd) { bd = d; best = p; } }
+    if (!best) return { x, y };
+    const len = Math.hypot(best.nx, best.ny);
+    return { x: Math.round((best.i + 0.5 - 0.35 * best.nx / len) * g.cell * 100) / 100, y: Math.round((best.j + 0.5 - 0.35 * best.ny / len) * g.cell * 100) / 100, dir: ((Math.round(Math.atan2(best.ny, best.nx) / D2R) % 360) + 360) % 360, mount: 'wall' };
+  }
+
+  // ---- browser side: pictures in, masks out ----
+  async function decode(src) { const img = new Image(); img.src = src; await img.decode(); return img; }
+  // A copy small enough to keep with the plan (under about 170 KB).
+  async function storeImage(file) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = await decode(url);
+      for (let side = 1000, q = 0.8; ; ) {
+        const k = Math.min(1, side / Math.max(img.naturalWidth, img.naturalHeight)), cv = document.createElement('canvas');
+        cv.width = Math.max(1, Math.round(img.naturalWidth * k)); cv.height = Math.max(1, Math.round(img.naturalHeight * k));
+        const x = cv.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, cv.width, cv.height); x.drawImage(img, 0, 0, cv.width, cv.height);
+        const out = cv.toDataURL('image/jpeg', q);
+        if (out.length <= 170000 || side < 420) return out;
+        if (q > 0.55) q -= 0.1; else side = Math.round(side * 0.8);
+      }
+    } finally { URL.revokeObjectURL(url); }
+  }
+  // Grey copy for reading, with a margin of the paper colour so the outside ring has room.
+  async function grayOf(src, side = 480) {
+    const img = await decode(src), k = side / Math.max(img.naturalWidth, img.naturalHeight), iw = Math.max(1, Math.round(img.naturalWidth * k)), ih = Math.max(1, Math.round(img.naturalHeight * k)), pad = Math.round(side * 0.15);
+    const a = document.createElement('canvas'); a.width = iw; a.height = ih; const ax = a.getContext('2d', { willReadFrequently: true }); ax.fillStyle = '#fff'; ax.fillRect(0, 0, iw, ih); ax.drawImage(img, 0, 0, iw, ih);
+    const px = ax.getImageData(0, 0, iw, ih).data, hist = new Uint32Array(256);
+    for (let i = 0; i < px.length; i += 4) hist[(px[i] * 77 + px[i + 1] * 150 + px[i + 2] * 29) >> 8]++;
+    const paper = hist.indexOf(Math.max(...hist)), w = iw + pad * 2, h = ih + pad * 2, gray = new Uint8Array(w * h).fill(paper);
+    for (let y = 0; y < ih; y++) for (let x = 0; x < iw; x++) { const i = (y * iw + x) * 4; gray[(y + pad) * w + x + pad] = (px[i] * 77 + px[i + 1] * 150 + px[i + 2] * 29) >> 8; }
+    return { gray, w, h, pad, iw, ih, frame: { x0: pad, y0: pad, x1: pad + iw - 1, y1: pad + ih - 1, tol: Math.round(Math.max(iw, ih) * 0.03) } };
+  }
+  function maskURL(mask, w, h, rgb) {
+    const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const x = cv.getContext('2d'), d = x.createImageData(w, h);
+    for (let i = 0; i < mask.length; i++) if (mask[i]) { d.data[i * 4] = rgb[0]; d.data[i * 4 + 1] = rgb[1]; d.data[i * 4 + 2] = rgb[2]; d.data[i * 4 + 3] = 255; }
+    x.putImageData(d, 0, 0); return cv.toDataURL('image/png');
+  }
+  // floor = { img, longM, preset, cover } -> a site whose walls come from the picture, or null if no walls were found.
+  async function prepare(floor) {
+    const gr = await grayOf(floor.img), an = analyze(gr.gray, gr.w, gr.h, { longM: floor.longM, preset: floor.preset, frame: gr.frame });
+    if (!an) return null;
+    const site = toSite(an, floor.cover || 'out'), k = an.mPerPx;
+    site.img = { href: floor.img, x: gr.pad * k, y: gr.pad * k, w: gr.iw * k, h: gr.ih * k };
+    site.overlay = maskURL(an.wall, gr.w, gr.h, [214, 48, 49]);
+    site.targetOverlay = maskURL(Uint8Array.from(site.grid.target), site.grid.cols, site.grid.rows, [13, 107, 95]);
+    site.preset = an.preset; site.size = { w: an.bbox.w * k, h: an.bbox.h * k };
+    return site;
+  }
+  return { PRESETS, COVER, otsu, dilate, erode, keepMain, bbox, wallsFrom, regions, analyze, toSite, optimize, autoPlan, snap, storeImage, grayOf, prepare };
+})();
+if (typeof module !== 'undefined') module.exports = Floor;
+
+</script>
+<script>
+const CFG = {"name":"Edrees Almahrooqi For CCTV Services","area":"Adam","areaAr":"أدم","email":"edreeesforbusniess@gmail.com","whatsapp":"96894346986","packages":[{"id":"entry-2mp","name":"Basic","nameAr":"الأساسية","tag":"Clear daytime picture and sound for a home or small shop.","tagAr":"صورة واضحة وصوت للمنزل أو المحل الصغير.","features":["2MP cameras with built-in microphone","Night vision","Recorder with phone viewing","One cable per camera"],"featuresAr":["كاميرات 2 ميجابكسل مع ميكروفون","رؤية ليلية","جهاز تسجيل مع مشاهدة من الهاتف","كابل واحد لكل كاميرا"],"from":184,"cam":"pro4-28","prices":[109,134,159,184,209,234,259,284,487,512,537,562,587,612,637,662]},{"id":"value-colorvu","name":"Color Night","nameAr":"الألوان الليلية","tag":"Full-color video at night, with alerts for people and vehicles.","tagAr":"تصوير ملوّن في الليل مع تنبيهات للأشخاص والمركبات.","features":["4MP cameras, color at night","Person and vehicle alerts","Built-in microphone","Recorder that filters false alarms"],"featuresAr":["كاميرات 4 ميجابكسل بألوان في الليل","تنبيهات للأشخاص والمركبات","ميكروفون مدمج","جهاز تسجيل يقلل الإنذارات الخاطئة"],"from":282,"cam":"pro4-28","prices":[153,196,239,282,325,368,411,454,649,692,735,778,821,864,907,950]},{"id":"pro-deterrence","name":"Smart Guard","nameAr":"الحارس الذكي","tag":"Cameras that warn intruders with light and sound, and footage you can search by description.","tagAr":"كاميرات تنبّه المتسللين بالضوء والصوت، مع بحث في التسجيلات بالوصف.","features":["4MP color night cameras","Flashing light and voice warning","Two-way talk from your phone","Search recordings by typing a description"],"featuresAr":["كاميرات 4 ميجابكسل بألوان ليلية","ضوء وامض وتحذير صوتي","تحدث من هاتفك عبر الكاميرا","بحث في التسجيلات بكتابة الوصف"],"from":425,"cam":"pro4-28","prices":[257,313,369,425,481,537,593,649,766,822,878,934,990,1046,1102,1158]},{"id":"4k-8mp","name":"4K Pro","nameAr":"برو 4K","tag":"Twice the resolution, for wide yards, farms and reading detail at a distance.","tagAr":"ضعف الدقة للساحات الواسعة والمزارع وقراءة التفاصيل من بعيد.","features":["8MP 4K cameras, color at night","Person and vehicle alerts","Smart-search recorder","Room for a second hard drive"],"featuresAr":["كاميرات 8 ميجابكسل 4K بألوان ليلية","تنبيهات للأشخاص والمركبات","جهاز تسجيل ببحث ذكي","مكان لقرص تخزين ثانٍ"],"from":605,"cam":"4k-28","prices":[302,403,504,605,706,807,908,1009,1171,1272,1373,1474,1575,1676,1777,1878]}],"cameras":[{"model":"TAPO-C210","group":"wifi","order":20,"kind":"indoor-pt","name":"Indoor Pan-Tilt Wi-Fi 3MP","nameAr":"كاميرا داخلية متحركة واي فاي 3 ميجابكسل","features":["Turns 360° from the phone app","Night vision","Two-way talk","No recorder needed"],"featuresAr":["تدور 360° من تطبيق الهاتف","رؤية ليلية","تحدث في الاتجاهين","لا تحتاج جهاز تسجيل"],"photo":"","price":17},{"model":"TAPO-C220","group":"wifi","order":21,"kind":"indoor-pt","name":"Indoor Pan-Tilt Wi-Fi 2.5K","nameAr":"كاميرا داخلية متحركة واي فاي 2.5K","features":["Sharper 2.5K picture","Follows people as they move","Two-way talk","No recorder needed"],"featuresAr":["صورة أوضح 2.5K","تتبع حركة الأشخاص","تحدث في الاتجاهين","لا تحتاج جهاز تسجيل"],"photo":"","price":19},{"model":"DS-2CD1023G3-LIU","group":"wired","order":1,"kind":"bullet","name":"2MP Bullet","nameAr":"كاميرا بوليت 2 ميجابكسل","features":["2MP Full HD picture","Night vision","Built-in microphone","Made for outdoors"],"featuresAr":["صورة 2 ميجابكسل Full HD","رؤية ليلية","ميكروفون مدمج","مصممة للخارج"],"photo":"","price":25},{"model":"DS-2CD1123G3-LIU","group":"wired","order":2,"kind":"dome","name":"2MP Indoor Dome","nameAr":"كاميرا قبة داخلية 2 ميجابكسل","features":["2MP Full HD picture","Night vision","Built-in microphone","Small and neat for indoors"],"featuresAr":["صورة 2 ميجابكسل Full HD","رؤية ليلية","ميكروفون مدمج","صغيرة وأنيقة للداخل"],"photo":"","price":25},{"model":"TAPO-C250","group":"wifi","order":22,"kind":"indoor-pt","name":"Indoor Pan-Tilt Wi-Fi 4MP","nameAr":"كاميرا داخلية متحركة واي فاي 4 ميجابكسل","features":["4MP picture","Follows people as they move","Two-way talk","Good for majlis, shop or baby room"],"featuresAr":["صورة 4 ميجابكسل","تتبع حركة الأشخاص","تحدث في الاتجاهين","مناسبة للمجلس أو المحل أو غرفة الطفل"],"photo":"","price":27},{"model":"TAPO-C520WS","group":"wifi","order":23,"kind":"pt","name":"Outdoor Pan-Tilt Wi-Fi 2K","nameAr":"كاميرا خارجية متحركة واي فاي 2K","features":["Turns 360° to watch the whole yard","Color night vision with spotlight","Two-way talk and alarm","Weatherproof"],"featuresAr":["تدور 360° لمراقبة الحوش كاملاً","رؤية ليلية ملوّنة مع كشاف","تحدث في الاتجاهين وإنذار","مقاومة للعوامل الجوية"],"photo":"","price":30},{"model":"DS-2CD1043G2-LIU","group":"wired","order":3,"kind":"bullet","name":"4MP Bullet","nameAr":"كاميرا بوليت 4 ميجابكسل","features":["4MP picture","Night vision with white light or infrared","Built-in microphone","98° wide view (2.8 mm lens)"],"featuresAr":["صورة 4 ميجابكسل","رؤية ليلية بضوء أبيض أو أشعة تحت حمراء","ميكروفون مدمج","زاوية رؤية 98° (عدسة 2.8 مم)"],"photo":"","price":31},{"model":"EZVIZ-H8C-PRO-4K","group":"wifi","order":24,"kind":"pt","name":"Outdoor Pan-Tilt Wi-Fi 4K","nameAr":"كاميرا خارجية متحركة واي فاي 4K","features":["Sharp 4K picture","Turns 360° from the app","Color night vision","Two-way talk"],"featuresAr":["صورة 4K واضحة","تدور 360° من التطبيق","رؤية ليلية ملوّنة","تحدث في الاتجاهين"],"photo":"","price":34},{"model":"DS-2CD1347G3H-LIU","group":"wired","order":4,"kind":"turret","name":"4MP ColorVu Turret","nameAr":"كاميرا ColorVu برجية 4 ميجابكسل","features":["4MP picture","Color video at night (ColorVu 3.0)","Person and vehicle alerts","Built-in microphone"],"featuresAr":["صورة 4 ميجابكسل","تصوير ملوّن في الليل (ColorVu 3.0)","تنبيهات للأشخاص والمركبات","ميكروفون مدمج"],"photo":"","price":43},{"model":"EZVIZ-H9C-3K","group":"wifi","order":25,"kind":"pt2","name":"Dual-Lens Outdoor Wi-Fi 3K","nameAr":"كاميرا خارجية بعدستين واي فاي 3K","features":["Two lenses: wide view and moving view at once","Color night vision","Two-way talk","Weatherproof"],"featuresAr":["عدستان: رؤية واسعة ورؤية متحركة معاً","رؤية ليلية ملوّنة","تحدث في الاتجاهين","مقاومة للعوامل الجوية"],"photo":"","price":43},{"model":"DS-2CD2347G3-LI2UY","group":"wired","order":5,"kind":"turret","name":"4MP Pro ColorVu Turret","nameAr":"كاميرا ColorVu برو 4 ميجابكسل","features":["4MP picture with a bright F1.0 lens","Color video at night","Person and vehicle alerts","111° wide view (2.8 mm lens)"],"featuresAr":["صورة 4 ميجابكسل بعدسة F1.0","تصوير ملوّن في الليل","تنبيهات للأشخاص والمركبات","زاوية رؤية 111° (عدسة 2.8 مم)"],"photo":"","price":55},{"model":"DS-2CD2347G3-LIS2UY/SL","group":"wired","order":6,"kind":"turret-sl","name":"4MP Turret with Siren Light","nameAr":"كاميرا برجية 4 ميجابكسل مع ضوء تحذير","features":["4MP color video at night","Flashing light and voice warning","Talk through the camera from your phone","111° wide view (2.8 mm lens)"],"featuresAr":["تصوير ملوّن 4 ميجابكسل في الليل","ضوء وامض وتحذير صوتي","تحدث عبر الكاميرا من هاتفك","زاوية رؤية 111° (عدسة 2.8 مم)"],"photo":"","price":56},{"model":"TAPO-C645D-KIT","group":"wifi","order":26,"kind":"solar","name":"Solar Battery Camera Kit","nameAr":"كاميرا بالطاقة الشمسية مع بطارية","features":["Solar panel and battery, no power cable","Turns to follow movement","Works anywhere your Wi-Fi reaches","Good for gates, sheds and farms"],"featuresAr":["لوح شمسي وبطارية بدون كابل كهرباء","تتحرك لتتبع الحركة","تعمل أينما وصل الواي فاي","مناسبة للبوابات والمخازن والمزارع"],"photo":"","price":65},{"model":"DS-2CD2087G2H-LIU","group":"wired","order":7,"kind":"bullet-4k","name":"8MP 4K ColorVu Bullet","nameAr":"كاميرا بوليت ColorVu بدقة 4K","features":["8MP 4K picture","Color video at night","105° wide view (2.8 mm lens)","Built-in microphone"],"featuresAr":["صورة 8 ميجابكسل 4K","تصوير ملوّن في الليل","زاوية رؤية 105° (عدسة 2.8 مم)","ميكروفون مدمج"],"photo":"","price":101}],"solutions":[{"id":"door-2wire","group":"door","groupName":"Intercom","groupNameAr":"الإنتركم","name":"Video Doorbell Intercom","nameAr":"جرس باب بالفيديو","tag":"See and talk to whoever is at the gate. Uses the old bell wire, so no new cables.","tagAr":"شاهد وتحدث مع من عند البوابة. يستخدم سلك الجرس القديم بدون كابلات جديدة.","features":["Door station with camera","Indoor screen","Uses your existing 2-wire bell cable","Installed and tested"],"featuresAr":["وحدة باب بكاميرا","شاشة داخلية","يستخدم سلك الجرس الحالي","تركيب وتجربة"],"price":53},{"id":"door-ip","group":"door","groupName":"Intercom","groupNameAr":"الإنتركم","name":"Smart Gate Intercom","nameAr":"إنتركم البوابة الذكي","tag":"Video intercom for villas, with an indoor touch screen.","tagAr":"إنتركم فيديو للفلل مع شاشة داخلية تعمل باللمس.","features":["HD door station with camera","7-inch indoor screen","Open the gate lock from the screen","Add more indoor screens later"],"featuresAr":["وحدة باب بكاميرا عالية الدقة","شاشة داخلية 7 بوصة","فتح قفل البوابة من الشاشة","إمكانية إضافة شاشات لاحقاً"],"price":117},{"id":"gate-card","group":"access","groupName":"Door access","groupNameAr":"التحكم بالدخول","name":"Door Lock with Card and PIN","nameAr":"قفل باب بالبطاقة والرقم السري","tag":"Staff and family open the door with a card or code. No more copying keys.","tagAr":"يفتح الموظفون والعائلة الباب ببطاقة أو رقم سري بدون نسخ مفاتيح.","features":["Card and PIN reader","280 kg magnetic lock","Exit button inside","Backup battery keeps it working in a power cut"],"featuresAr":["قارئ بطاقة ورقم سري","قفل مغناطيسي 280 كجم","زر خروج من الداخل","بطارية احتياطية تعمل عند انقطاع الكهرباء"],"price":79},{"id":"gate-face","group":"access","groupName":"Door access","groupNameAr":"التحكم بالدخول","name":"Face Recognition Door","nameAr":"باب بالتعرف على الوجه","tag":"The door opens for faces you register. Also works with cards.","tagAr":"يفتح الباب للوجوه المسجلة فقط، ويعمل أيضاً بالبطاقات.","features":["Face, card and PIN","Keeps a record of who came in","280 kg magnetic lock","Backup battery"],"featuresAr":["الوجه والبطاقة والرقم السري","سجل لمن دخل ومتى","قفل مغناطيسي 280 كجم","بطارية احتياطية"],"price":107},{"id":"wifi-mesh","group":"wifi","groupName":"Wi-Fi","groupNameAr":"الواي فاي","name":"Whole-Home Wi-Fi","nameAr":"واي فاي لكامل المنزل","tag":"Strong Wi-Fi in every room, so phones and Wi-Fi cameras stay connected.","tagAr":"واي فاي قوي في كل غرفة حتى تبقى الهواتف والكاميرات متصلة.","features":["Wi-Fi 6 router plus 2 mesh points","One network name for the whole house","Set up and placed for best signal","Works with your Omantel or Ooredoo line"],"featuresAr":["راوتر واي فاي 6 ونقطتا شبكة","اسم شبكة واحد لكامل المنزل","تركيب وتوزيع لأفضل إشارة","يعمل مع خط عمانتل أو أوريدو"],"price":63},{"id":"wifi-ap","group":"wifi","groupName":"Wi-Fi","groupNameAr":"الواي فاي","name":"Ceiling Wi-Fi Point","nameAr":"نقطة واي فاي سقفية","tag":"Neat ceiling Wi-Fi for a majlis, office or shop, powered through the network cable.","tagAr":"واي فاي سقفي أنيق للمجلس أو المكتب أو المحل، يعمل عبر كابل الشبكة.","features":["Wi-Fi 6 ceiling access point","Many users at once","One cable for data and power","Add more points for big halls"],"featuresAr":["نقطة وصول سقفية واي فاي 6","يتحمل عدداً كبيراً من المستخدمين","كابل واحد للبيانات والكهرباء","إمكانية إضافة نقاط للقاعات الكبيرة"],"price":53},{"id":"sound-120","group":"sound","groupName":"Sound","groupNameAr":"الصوت","name":"Majlis and Mosque Sound","nameAr":"نظام صوت للمجلس والمسجد","tag":"Clear sound for prayers, talks and events, with 6 ceiling speakers.","tagAr":"صوت واضح للصلاة والمحاضرات والمناسبات مع 6 سماعات سقفية.","features":["120 W amplifier with 6 zones","6 ceiling speakers","Separate volume per area","Microphone quoted on request"],"featuresAr":["مضخم 120 واط بست مناطق","6 سماعات سقفية","تحكم بالصوت لكل منطقة","الميكروفون حسب الطلب"],"price":149},{"id":"sound-240","group":"sound","groupName":"Sound","groupNameAr":"الصوت","name":"Large Hall Sound","nameAr":"نظام صوت للقاعات الكبيرة","tag":"For bigger mosques, halls and schools.","tagAr":"للمساجد والقاعات والمدارس الكبيرة.","features":["240 W amplifier with 6 zones","10 ceiling speakers","Separate volume per area","Microphone quoted on request"],"featuresAr":["مضخم 240 واط بست مناطق","10 سماعات سقفية","تحكم بالصوت لكل منطقة","الميكروفون حسب الطلب"],"price":225},{"id":"shop-screen","group":"shop","groupName":"For shops","groupNameAr":"للمحلات","name":"Shop Screen and Backup Power","nameAr":"شاشة للمحل وطاقة احتياطية","tag":"Watch your cameras at the counter and keep recording through power cuts.","tagAr":"شاهد الكاميرات عند الكاشير واستمر بالتسجيل عند انقطاع الكهرباء.","features":["22-inch screen for the counter","1 kVA UPS for recorder and switch","Add to any camera package"],"featuresAr":["شاشة 22 بوصة للكاشير","UPS بقدرة 1 كيلو فولت أمبير للمسجل والسويتش","تضاف إلى أي باقة كاميرات"],"price":88}],"plans":[{"model":"AMC-BASIC","cams":4,"name":"Care Basic","nameAr":"رعاية أساسية","features":["Up to 4 cameras","One visit a year: clean, check and adjust","Hard drive health check","Help by WhatsApp when the app stops working"],"featuresAr":["حتى 4 كاميرات","زيارة سنوية: تنظيف وفحص وضبط","فحص صحة قرص التخزين","مساعدة عبر واتساب عند توقف التطبيق"],"price":15},{"model":"AMC-STANDARD","cams":8,"name":"Care Standard","nameAr":"رعاية قياسية","features":["Up to 8 cameras","Two visits a year","Hard drive and recorder check, firmware updates","Priority repair visits"],"featuresAr":["حتى 8 كاميرات","زيارتان في السنة","فحص القرص وجهاز التسجيل وتحديث البرامج","أولوية في زيارات الإصلاح"],"price":25},{"model":"AMC-PLUS","cams":16,"name":"Care Plus","nameAr":"رعاية بلس","features":["Up to 16 cameras","Visit every 3 months","Full system check and report","Free labour on repairs (parts extra)"],"featuresAr":["حتى 16 كاميرا","زيارة كل 3 أشهر","فحص كامل للنظام مع تقرير","إصلاح بدون أجرة عمل (القطع على حسابك)"],"price":40}],"repairs":[{"model":"FIX-VISIT","order":1,"name":"Visit and fault check","nameAr":"زيارة وفحص العطل","text":"I find what is wrong and tell you the cost before any work. Deducted if you go ahead.","textAr":"أحدد العطل وأخبرك بالتكلفة قبل أي عمل. يُخصم المبلغ إذا تم الإصلاح.","price":5},{"model":"FIX-APP","order":2,"name":"Cameras not showing on the phone","nameAr":"الكاميرات لا تظهر على الهاتف","text":"Hik-Connect or EZVIZ app set up again on up to 3 phones.","textAr":"إعادة ضبط تطبيق Hik-Connect أو EZVIZ على حتى 3 هواتف.","price":5},{"model":"FIX-PASSWORD","order":3,"name":"Forgot the recorder password","nameAr":"نسيت كلمة مرور جهاز التسجيل","text":"Password reset and the recorder set up again, recordings kept where possible.","textAr":"إعادة تعيين كلمة المرور وضبط الجهاز مع الحفاظ على التسجيلات قدر الإمكان.","price":8},{"model":"FIX-CAMERA","order":4,"name":"Camera not working","nameAr":"كاميرا لا تعمل","text":"Faulty camera replaced and connected to your system. Camera priced separately.","textAr":"استبدال الكاميرا المعطلة وربطها بالنظام. سعر الكاميرا منفصل.","price":6},{"model":"FIX-SWITCH","order":5,"name":"All cameras off after a power cut","nameAr":"كل الكاميرات توقفت بعد انقطاع الكهرباء","text":"Burnt PoE switch or power supply replaced and tested. Part priced separately.","textAr":"استبدال سويتش أو مزود طاقة محترق وتجربته. القطعة بسعر منفصل.","price":8},{"model":"FIX-HDD","order":6,"name":"Not recording / storage full","nameAr":"لا يسجّل أو التخزين ممتلئ","text":"Hard drive checked, replaced or added, and recording schedule fixed. Drive extra.","textAr":"فحص القرص أو استبداله أو إضافة قرص، وضبط جدول التسجيل. القرص بسعر منفصل.","price":5},{"model":"FIX-RECORDER","order":7,"name":"Recorder faulty or too old","nameAr":"جهاز التسجيل معطل أو قديم","text":"New recorder installed and all cameras moved to it. Recorder extra.","textAr":"تركيب جهاز تسجيل جديد ونقل الكاميرات إليه. الجهاز بسعر منفصل.","price":10},{"model":"FIX-CABLE","order":8,"name":"Cable or connector damaged","nameAr":"كابل أو وصلة تالفة","text":"Per camera point. Waterproof joints outdoors.","textAr":"لكل نقطة كاميرا. وصلات مقاومة للماء في الخارج.","price":4},{"model":"FIX-MOVE","order":9,"name":"Move a camera","nameAr":"نقل كاميرا","text":"Camera moved to a better spot, cable extended and aimed.","textAr":"نقل الكاميرا لمكان أفضل وتمديد الكابل وضبط الاتجاه.","price":8},{"model":"FIX-CLEAN","order":10,"name":"Blurry or dirty picture","nameAr":"صورة غير واضحة","text":"All cameras cleaned, re-aimed and checked (up to 8).","textAr":"تنظيف كل الكاميرات وضبط اتجاهها وفحصها (حتى 8).","price":10}]};
+const T = {
+  en: { areaUp: (CFG.area || '').toUpperCase(), navCta: 'Get a quote', h1: 'See your gate <em>in color</em> at 2 a.m.',
+    lede: 'Hikvision camera systems supplied, installed and set up on your phone. Serving ' + CFG.area + ' and nearby.',
+    cta: 'Get a quote on WhatsApp', cta2: 'See packages', capL: 'Standard night vision', capR: 'Color night vision · illustration',
+    pkTitle: 'Packages', pkSub: 'Prices are for 4 cameras, installed, with a recorder and 2TB of storage. Every site is different, so the final price comes after a visit.',
+    from: 'from', omr: 'OMR', pick: 'Ask about this package',
+    howTitle: 'How it works', howSub: 'Three steps from first message to watching your cameras.',
+    s1: 'Send a message', s1p: 'Tell me where the property is and what you want to watch.',
+    s2: 'Site visit and quote', s2p: 'I check camera positions and cable routes, then send a written quote.',
+    s3: 'Installation and handover', s3p: 'Cameras mounted, recorder configured, and live view set up on your phone.',
+    svTitle: 'Repairs and upgrades', svText: 'Already have cameras? I replace failed switches, recorders and cameras, add cameras to an existing system, and set up viewing on your phone.',
+    formTitle: 'Request a quote', formSub: 'Fill this in and it opens WhatsApp with your request ready to send.',
+    fName: 'Name', fArea: 'Area or village', fProp: 'Property', fCams: 'Cameras', fPack: 'Package', fNotes: 'Notes',
+    props: ['Home', 'Shop', 'Farm', 'Warehouse or office'], unsure: 'Not sure yet', send: 'Open WhatsApp',
+    noWa: 'WhatsApp is not connected to this page yet. Copy your request and send it by email to', copy: 'Copy request', copied: 'Copied',
+    foot: 'Independent installer. Hikvision is a trademark of its owner.',
+    m: { head: 'Quote request (website)', name: 'Name', area: 'Area', prop: 'Property', cams: 'Cameras', pack: 'Package', notes: 'Notes' },
+    fxTitle: 'Repairs for any CCTV system', fxSub: 'Already have cameras that stopped working? I fix systems of any brand, not only ones I installed. Tap a problem to send it on WhatsApp.',
+    fxNote: 'Prices are labour. Parts, if needed, are quoted before the work starts. Care Plus members pay no labour.', fxFrom: 'from', fxAsk: 'Repair needed: ', fxProp: 'Repair',
+    wfTitle: 'Wi-Fi cameras', wfSub: 'No recorder and no long cables: each camera connects to your home Wi-Fi and records to its own memory card (not included). Price includes setup on your phone.',
+    moTitle: 'More than cameras', moSub: 'Intercoms, door locks, Wi-Fi and sound systems, supplied and installed. Prices include installation; the final price comes after a visit.',
+    all: 'All', moAsk: 'Ask about this', moNote: 'Interested in: ',
+    caTitle: 'Yearly maintenance plans', caSub: 'Keep your cameras recording. One yearly payment covers regular visits, checks and help when something stops working.',
+    perYear: 'per year', caAsk: 'Choose this plan', caNote: 'Maintenance plan: ',
+    cmTitle: 'Need just one camera?', cmSub: 'Each price is for one camera, supplied and installed. It records to a memory card or joins a recorder you already have; the card or recorder is not included.',
+    cmAsk: 'Ask about this camera', cmOne: 'Single camera: ',
+    fpTitle: 'How many cameras does your home need?', fpSub: 'Upload a picture of your floor plan. The page finds the walls, places the cameras and gives you a starting price.',
+    fpUpload: 'Upload floor plan', fpLong: 'Longest outside length (m)', fpCover: 'What to watch', fpPack: 'Package', covers: [['out', 'Around the outside'], ['in', 'Inside the rooms'], ['all', 'Inside and outside']],
+    fpEmpty: 'A photo, screenshot or scan of the plan works. Take it straight on, so the walls are clear.', fpReading: 'Reading your plan…',
+    fpNoWalls: 'No walls were found in this picture. Try a sharper photo taken straight on, or a screenshot of the plan.', fpNone: 'Nothing to cover was found. Check the length, or try another option under What to watch.',
+    fpCams: 'Cameras', fpSees: 'Area in view', fpPrice: 'From about', fpSize: 'Plan size', fpMany: 'Over 16 cameras: ask for a quote', fpSend: 'Send this to me on WhatsApp',
+    fpPrivacy: 'Your picture stays on your phone. Nothing is uploaded. This is an estimate; the final plan comes after a site visit.',
+    fpKeyWalls: 'Walls found', fpKeyView: 'Camera view', fpNote: 'Floor plan checked on the website', fpPic: 'I will send the plan picture in this chat.', fpOut: 'outside', fpIn: 'inside', fpAll: 'inside and outside' },
+  ar: { areaUp: CFG.areaAr || CFG.area, navCta: 'اطلب عرض سعر', h1: 'شاهد بوابتك <em>بالألوان</em> حتى في الثانية فجراً',
+    lede: 'أنظمة كاميرات هيكفيجن: توريد وتركيب وربط بهاتفك. نخدم ' + (CFG.areaAr || CFG.area) + ' والمناطق المجاورة.',
+    cta: 'اطلب عرض سعر عبر واتساب', cta2: 'شاهد الباقات', capL: 'رؤية ليلية عادية', capR: 'رؤية ليلية ملوّنة · رسم توضيحي',
+    pkTitle: 'الباقات', pkSub: 'الأسعار لأربع كاميرات مع التركيب وجهاز التسجيل وقرص تخزين 2 تيرابايت. كل موقع يختلف، لذلك السعر النهائي بعد المعاينة.',
+    from: 'ابتداءً من', omr: 'ر.ع.', pick: 'اسأل عن هذه الباقة',
+    howTitle: 'كيف نعمل', howSub: 'ثلاث خطوات من أول رسالة إلى مشاهدة كاميراتك.',
+    s1: 'أرسل رسالة', s1p: 'أخبرني بموقع العقار وما الذي تريد مراقبته.',
+    s2: 'معاينة وعرض سعر', s2p: 'أحدد أماكن الكاميرات ومسارات الكابلات ثم أرسل عرض سعر مكتوباً.',
+    s3: 'التركيب والتسليم', s3p: 'تركيب الكاميرات وضبط جهاز التسجيل وتشغيل المشاهدة المباشرة على هاتفك.',
+    svTitle: 'الصيانة والتطوير', svText: 'لديك كاميرات بالفعل؟ أستبدل السويتشات وأجهزة التسجيل والكاميرات المعطلة، وأضيف كاميرات للنظام الحالي، وأجهّز المشاهدة على هاتفك.',
+    formTitle: 'اطلب عرض سعر', formSub: 'املأ البيانات وسيفتح واتساب برسالة جاهزة للإرسال.',
+    fName: 'الاسم', fArea: 'المنطقة أو القرية', fProp: 'نوع المكان', fCams: 'عدد الكاميرات', fPack: 'الباقة', fNotes: 'ملاحظات',
+    props: ['منزل', 'محل', 'مزرعة', 'مخزن أو مكتب'], unsure: 'لست متأكداً بعد', send: 'افتح واتساب',
+    noWa: 'واتساب غير مربوط بهذه الصفحة بعد. انسخ طلبك وأرسله بالبريد الإلكتروني إلى', copy: 'انسخ الطلب', copied: 'تم النسخ',
+    foot: 'فنّي تركيب مستقل. هيكفيجن علامة تجارية لمالكها.',
+    m: { head: 'طلب عرض سعر (الموقع)', name: 'الاسم', area: 'المنطقة', prop: 'نوع المكان', cams: 'عدد الكاميرات', pack: 'الباقة', notes: 'ملاحظات' },
+    fxTitle: 'إصلاح أي نظام كاميرات', fxSub: 'لديك كاميرات توقفت عن العمل؟ أصلح أنظمة كل الماركات، وليس فقط التي ركّبتها. اضغط على المشكلة لإرسالها عبر واتساب.',
+    fxNote: 'الأسعار أجرة عمل. القطع إن لزمت تُسعّر قبل بدء العمل. مشتركو رعاية بلس لا يدفعون أجرة العمل.', fxFrom: 'من', fxAsk: 'مطلوب إصلاح: ', fxProp: 'إصلاح',
+    wfTitle: 'كاميرات واي فاي', wfSub: 'بدون جهاز تسجيل وبدون كابلات طويلة: كل كاميرا تتصل بالواي فاي في منزلك وتسجّل على بطاقة ذاكرة خاصة بها (غير مشمولة). السعر يشمل الربط بهاتفك.',
+    moTitle: 'أكثر من كاميرات', moSub: 'إنتركم وأقفال أبواب وواي فاي وأنظمة صوت مع التوريد والتركيب. الأسعار تشمل التركيب، والسعر النهائي بعد المعاينة.',
+    all: 'الكل', moAsk: 'اسأل عن هذا', moNote: 'مهتم بـ: ',
+    caTitle: 'خطط الصيانة السنوية', caSub: 'حافظ على تسجيل كاميراتك. دفعة سنوية واحدة تغطي الزيارات الدورية والفحص والمساعدة عند حدوث عطل.',
+    perYear: 'في السنة', caAsk: 'اختر هذه الخطة', caNote: 'خطة صيانة: ',
+    cmTitle: 'تحتاج كاميرا واحدة فقط؟', cmSub: 'كل سعر لكاميرا واحدة مع التوريد والتركيب. تسجّل على بطاقة ذاكرة أو تُربط بجهاز تسجيل لديك، والبطاقة أو جهاز التسجيل غير مشمولين.',
+    cmAsk: 'اسأل عن هذه الكاميرا', cmOne: 'كاميرا واحدة: ',
+    fpTitle: 'كم كاميرا يحتاج منزلك؟', fpSub: 'ارفع صورة مخطط منزلك. تحدد الصفحة الجدران وتضع الكاميرات وتعطيك سعراً مبدئياً.',
+    fpUpload: 'ارفع المخطط', fpLong: 'أطول ضلع خارجي (م)', fpCover: 'ماذا تريد أن تراقب', fpPack: 'الباقة', covers: [['out', 'حول المنزل من الخارج'], ['in', 'داخل الغرف'], ['all', 'الداخل والخارج']],
+    fpEmpty: 'تكفي صورة أو لقطة شاشة أو مسح للمخطط. التقط الصورة من الأمام مباشرة لتظهر الجدران بوضوح.', fpReading: 'جارٍ قراءة المخطط…',
+    fpNoWalls: 'لم نجد جدراناً في هذه الصورة. جرّب صورة أوضح ملتقطة من الأمام، أو لقطة شاشة للمخطط.', fpNone: 'لم نجد مساحة للمراقبة. تأكد من الطول، أو جرّب خياراً آخر في «ماذا تريد أن تراقب».',
+    fpCams: 'عدد الكاميرات', fpSees: 'المساحة المغطاة', fpPrice: 'ابتداءً من حوالي', fpSize: 'مقاس المخطط', fpMany: 'أكثر من 16 كاميرا: اطلب عرض سعر', fpSend: 'أرسل هذا لي عبر واتساب',
+    fpPrivacy: 'صورتك تبقى على هاتفك ولا يُرفع شيء. هذا تقدير مبدئي، والمخطط النهائي بعد المعاينة.',
+    fpKeyWalls: 'الجدران المكتشفة', fpKeyView: 'مجال رؤية الكاميرا', fpNote: 'تم فحص المخطط على الموقع', fpPic: 'سأرسل صورة المخطط في هذه المحادثة.', fpOut: 'الخارج', fpIn: 'الداخل', fpAll: 'الداخل والخارج' },
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let lang = 'en';
+const MO = { group: 'all' };
+try { lang = localStorage.getItem('lang') || ((navigator.language || '').startsWith('ar') ? 'ar' : 'en'); } catch (e) {}
+if (!T[lang]) lang = 'en';
+
+function message() {
+  const t = T[lang].m, v = id => $(id).value.trim();
+  const rows = [[t.name, v('f-name')], [t.area, v('f-area')], [t.prop, $('f-prop').value], [t.cams, v('f-cams')], [t.pack, $('f-pack').value], [t.notes, v('f-notes')]];
+  return [t.head, ...rows.filter(r => r[1]).map(r => r[0] + ': ' + r[1])].join('\n');
+}
+function refreshSend() {
+  const m = message();
+  if (CFG.whatsapp) $('send').href = 'https://wa.me/' + CFG.whatsapp + '?text=' + encodeURIComponent(m);
+  $('msgOut').textContent = m;
+}
+function render() {
+  const t = T[lang];
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; if (k === 'h1') el.innerHTML = t[k]; else el.textContent = t[k]; });
+  $('lang').textContent = lang === 'ar' ? 'English' : 'العربية';
+  $('bizName').textContent = $('footName').textContent = CFG.name;
+  $('footMail').textContent = CFG.email; $('mail').textContent = CFG.email;
+  const keepProp = $('f-prop').selectedIndex, keepPack = $('f-pack').selectedIndex;
+  $('f-prop').innerHTML = t.props.map(p => '<option>' + esc(p) + '</option>').join('');
+  $('f-pack').innerHTML = '<option>' + esc(t.unsure) + '</option>' + CFG.packages.map(p => '<option>' + esc(lang === 'ar' ? p.nameAr : p.name) + '</option>').join('');
+  if (keepProp > 0) $('f-prop').selectedIndex = keepProp;
+  if (keepPack > 0) $('f-pack').selectedIndex = keepPack;
+  $('packs').innerHTML = CFG.packages.map((p, i) => '<article class="pack"><h3>' + esc(lang === 'ar' ? p.nameAr : p.name) + '</h3><div class="price">' + esc(t.from) + '<b>' + esc(p.from) + '</b>' + esc(t.omr) + '</div><p>' + esc(lang === 'ar' ? p.tagAr : p.tag) + '</p><ul>' +
+    (lang === 'ar' ? p.featuresAr : p.features).map(f => '<li>' + esc(f) + '</li>').join('') + '</ul><a class="btn sm" href="#quote" data-pick="' + (i + 1) + '">' + esc(t.pick) + '</a></article>').join('');
+  $('sendBox').hidden = !CFG.whatsapp; $('fallback').hidden = !!CFG.whatsapp;
+  const allCams = CFG.cameras || [], camCard = c => '<article class="cam"><div class="pic">' + (c.photo ? '<img src="' + c.photo + '" alt="' + esc(c.name) + '">' : camArt(c.kind)) + '</div><div class="body"><h3>' + esc(lang === 'ar' ? c.nameAr : c.name) + '</h3><div class="model">' + esc(c.model) + '</div><ul>' +
+    (lang === 'ar' ? c.featuresAr : c.features).map(f => '<li>' + esc(f) + '</li>').join('') + '</ul><div class="price">' + esc(t.from) + '<b>' + esc(c.price) + '</b>' + esc(t.omr) + '</div><a class="btn sm" href="#quote" data-cam="' + allCams.indexOf(c) + '">' + esc(t.cmAsk) + '</a></div></article>';
+  const wired = allCams.filter(c => c.group !== 'wifi'), wifi = allCams.filter(c => c.group === 'wifi');
+  $('cameras').hidden = !allCams.length;
+  $('cams').innerHTML = wired.map(camCard).join(''); $('cams').hidden = !wired.length;
+  $('wcams').innerHTML = wifi.map(camCard).join(''); $('wifiBox').hidden = !wifi.length;
+  const sols = CFG.solutions || [], groups = [...new Set(sols.map(x => x.group))];
+  if (MO.group !== 'all' && !groups.includes(MO.group)) MO.group = 'all';
+  $('more').hidden = !sols.length;
+  $('moTabs').innerHTML = (groups.length > 1 ? [['all', t.all]].concat(groups.map(g => { const x = sols.find(y => y.group === g); return [g, lang === 'ar' ? x.groupNameAr : x.groupName]; })) : []).map(([g, l]) => '<button type="button" data-g="' + g + '" aria-pressed="' + (MO.group === g) + '">' + esc(l) + '</button>').join('');
+  $('sols').innerHTML = sols.map((x, i) => (MO.group === 'all' || MO.group === x.group) ? '<article class="pack"><div class="grp">' + esc(lang === 'ar' ? x.groupNameAr : x.groupName) + '</div><h3>' + esc(lang === 'ar' ? x.nameAr : x.name) + '</h3><div class="price">' + esc(t.from) + '<b>' + esc(x.price) + '</b>' + esc(t.omr) + '</div><p>' + esc(lang === 'ar' ? x.tagAr : x.tag) + '</p><ul>' +
+    (lang === 'ar' ? x.featuresAr : x.features).map(f => '<li>' + esc(f) + '</li>').join('') + '</ul><a class="btn sm" href="#quote" data-sol="' + i + '">' + esc(t.moAsk) + '</a></article>' : '').join('');
+  const fixes = CFG.repairs || [];
+  $('repair').hidden = !fixes.length;
+  $('fixes').innerHTML = fixes.map((f, i) => '<a class="fix" href="#quote" data-fix="' + i + '"><div class="t"><h3>' + esc(lang === 'ar' ? f.nameAr : f.name) + '</h3><p>' + esc(lang === 'ar' ? f.textAr : f.text) + '</p></div><div class="pr"><small>' + esc(t.fxFrom) + '</small><b>' + esc(f.price) + '</b><small>' + esc(t.omr) + '</small></div></a>').join('');
+  const plans = CFG.plans || [];
+  $('care').hidden = !plans.length;
+  $('plans').innerHTML = plans.map((p, i) => '<article class="pack plan"><h3>' + esc(lang === 'ar' ? p.nameAr : p.name) + '</h3><div class="price"><b>' + esc(p.price) + '</b>' + esc(t.omr) + ' <span class="per">' + esc(t.perYear) + '</span></div><ul>' +
+    (lang === 'ar' ? p.featuresAr : p.features).map(f => '<li>' + esc(f) + '</li>').join('') + '</ul><a class="btn sm" href="#quote" data-plan="' + i + '">' + esc(t.caAsk) + '</a></article>').join('');
+  const cv = $('fp-cover').value || 'out', pk = $('fp-pack').selectedIndex;
+  $('fp-cover').innerHTML = t.covers.map(([v, l]) => '<option value="' + v + '">' + esc(l) + '</option>').join(''); $('fp-cover').value = cv;
+  $('fp-pack').innerHTML = CFG.packages.map((p, i) => '<option value="' + i + '">' + esc(lang === 'ar' ? p.nameAr : p.name) + '</option>').join(''); $('fp-pack').selectedIndex = pk > 0 ? pk : Math.min(1, CFG.packages.length - 1);
+  fpShow();
+  refreshSend();
+}
+// ---- floor plan check ----
+const FP = { img: null, site: null, cams: [], pct: 0, busy: false, err: '' };
+async function fpRead() {
+  if (!FP.img) return;
+  FP.busy = true; FP.err = ''; fpShow();
+  try { FP.site = await Floor.prepare({ img: FP.img, longM: +$('fp-long').value || 20, preset: 'auto', cover: $('fp-cover').value }); } catch (e) { FP.site = null; }
+  FP.busy = false; if (!FP.site) { FP.err = 'fpNoWalls'; return fpShow(); }
+  fpPlace();
+}
+function fpPlace() {
+  const p = CFG.packages[+$('fp-pack').value] || CFG.packages[0], cover = $('fp-cover').value;
+  const r = Floor.autoPlan(FP.site, (p && p.cam) || 'pro4-28', cover, 16);
+  FP.cams = r.cams.map(c => Core.camSpec({ ...c, profile: (p && p.cam) || 'pro4-28', h: 3, aim: 8 })); FP.pct = FP.cams.length ? Core.coveredFraction(FP.site, FP.cams).pct : 0;
+  FP.err = FP.cams.length ? '' : 'fpNone'; fpShow();
+}
+function fpSvg() {
+  const s = FP.site, u = Math.max(s.w, s.d) / 45, n2 = v => (+v).toFixed(2), pts = a => a.map(q => n2(q[0]) + ',' + n2(q[1])).join(' ');
+  let fans = '', dots = '';
+  FP.cams.forEach((c, i) => {
+    fans += '<polygon points="' + pts(Core.coveragePoly(c, s, c.light)) + '" fill="rgba(244,173,66,0.22)"/><polygon points="' + pts(Core.coveragePoly(c, s, Math.min(c.dori[2], c.light))) + '" fill="rgba(244,173,66,0.32)"/>';
+    const a = c.dir * Math.PI / 180;
+    dots += '<line x1="' + n2(c.x) + '" y1="' + n2(c.y) + '" x2="' + n2(c.x + Math.cos(a) * u * 2.2) + '" y2="' + n2(c.y + Math.sin(a) * u * 2.2) + '" stroke="#0c1424" stroke-width="' + n2(u * 0.32) + '" stroke-linecap="round"/><circle cx="' + n2(c.x) + '" cy="' + n2(c.y) + '" r="' + n2(u * 0.95) + '" fill="#0c1424" stroke="#f4ad42" stroke-width="' + n2(u * 0.2) + '"/><text x="' + n2(c.x) + '" y="' + n2(c.y + u * 0.35) + '" text-anchor="middle" font-size="' + n2(u) + '" font-weight="700" fill="#fff" font-family="Arial, sans-serif">' + (i + 1) + '</text>';
+  });
+  return '<svg viewBox="0 0 ' + n2(s.w) + ' ' + n2(s.d) + '" role="img" aria-label="Your floor plan with ' + FP.cams.length + ' suggested cameras"><rect width="' + n2(s.w) + '" height="' + n2(s.d) + '" fill="#fff"/><image href="' + s.img.href + '" x="' + n2(s.img.x) + '" y="' + n2(s.img.y) + '" width="' + n2(s.img.w) + '" height="' + n2(s.img.h) + '" preserveAspectRatio="none"/><image href="' + s.overlay + '" x="0" y="0" width="' + n2(s.w) + '" height="' + n2(s.d) + '" preserveAspectRatio="none" opacity="0.4"/>' + fans + dots + '</svg>';
+}
+function fpShow() {
+  const t = T[lang], v = $('fp-view'), res = $('fp-res'), send = $('fp-send'), done = FP.site && !FP.busy && !FP.err;
+  v.innerHTML = FP.busy ? '<div class="ph">' + esc(t.fpReading) + '</div>' : FP.err ? '<div class="ph">' + esc(t[FP.err]) + '</div>' : FP.site ? fpSvg() : '<div class="ph">' + esc(t.fpEmpty) + '</div>';
+  $('fp-key').hidden = !done; res.hidden = !done; send.hidden = !done || !CFG.whatsapp;
+  if (!done) return;
+  const p = CFG.packages[+$('fp-pack').value] || CFG.packages[0], n = FP.cams.length, price = p && p.prices && p.prices[n - 1];
+  res.innerHTML = '<span>' + esc(t.fpCams) + '</span><b class="big">' + n + '</b><span>' + esc(t.fpSees) + '</span><b>' + FP.pct + '%</b><span>' + esc(t.fpPrice) + '</span><b>' + (price ? esc(price) + ' ' + esc(t.omr) : esc(t.fpMany)) + '</b><span>' + esc(t.fpSize) + '</span><b dir="ltr">' + FP.site.size.w.toFixed(1) + ' × ' + FP.site.size.h.toFixed(1) + ' m</b>';
+  const cover = { out: t.fpOut, in: t.fpIn, all: t.fpAll }[$('fp-cover').value], m = t.m;
+  const msg = [m.head, m.cams + ': ' + n, m.pack + ': ' + (lang === 'ar' ? p.nameAr : p.name), m.notes + ': ' + t.fpNote + ' (' + cover + ', ' + FP.site.size.w.toFixed(1) + ' × ' + FP.site.size.h.toFixed(1) + ' m). ' + t.fpPic].join('\n');
+  send.href = 'https://wa.me/' + CFG.whatsapp + '?text=' + encodeURIComponent(msg);
+}
+$('fp-file').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  FP.busy = true; FP.site = null; fpShow();
+  try { FP.img = await Floor.storeImage(f); } catch (err) { FP.img = null; FP.busy = false; FP.err = 'fpNoWalls'; return fpShow(); }
+  fpRead();
+});
+let fpT = 0;
+$('fp-long').addEventListener('input', () => { clearTimeout(fpT); fpT = setTimeout(fpRead, 450); });
+$('fp-cover').addEventListener('change', fpRead);
+$('fp-pack').addEventListener('change', () => { if (FP.site) fpPlace(); });
+$('lang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('lang', lang); } catch (e) {} render(); };
+$('form').addEventListener('input', refreshSend);
+$('form').addEventListener('submit', e => e.preventDefault());
+// Drawn pictures of each camera body (no product photos are copied). Your own photos replace them when added in the app.
+function camArt(kind) {
+  const dark = kind === 'bullet-4k', body = dark ? ['#4a505b', '#1c2028'] : ['#ffffff', '#c7ccd5'], edge = dark ? '#0d1015' : '#9aa1ad', id = 'g' + Math.random().toString(36).slice(2, 7);
+  const defs = '<defs><linearGradient id="' + id + 'b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + body[0] + '"/><stop offset="1" stop-color="' + body[1] + '"/></linearGradient><radialGradient id="' + id + 'l" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#3b4a66"/><stop offset=".55" stop-color="#0b0f17"/><stop offset="1" stop-color="#000"/></radialGradient><radialGradient id="' + id + 's" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="' + body[0] + '"/><stop offset="1" stop-color="' + body[1] + '"/></radialGradient></defs>';
+  const lens = (x, y, r) => '<circle cx="' + x + '" cy="' + y + '" r="' + (r + 4) + '" fill="#1a1f29"/><circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="url(#' + id + 'l)"/><circle cx="' + (x - r * .35) + '" cy="' + (y - r * .35) + '" r="' + (r * .22) + '" fill="#fff" opacity=".75"/><circle cx="' + (x + r * .3) + '" cy="' + (y + r * .25) + '" r="' + (r * .1) + '" fill="#8fb4ff" opacity=".6"/>';
+  const shadow = '<ellipse cx="100" cy="122" rx="62" ry="6" fill="#000" opacity=".12"/>';
+  let g = '';
+  if (kind === 'turret' || kind === 'turret-sl') {
+    g = shadow + '<ellipse cx="100" cy="104" rx="52" ry="13" fill="' + edge + '"/><ellipse cx="100" cy="100" rx="52" ry="13" fill="url(#' + id + 'b)"/><circle cx="100" cy="68" r="38" fill="url(#' + id + 's)" stroke="' + edge + '" stroke-width="1.2"/><path d="M62 72a38 38 0 0 0 76 0" fill="none" stroke="' + edge + '" stroke-width="1.2" opacity=".6"/>' + lens(112, 66, 13) +
+      (kind === 'turret-sl' ? '<rect x="70" y="86" width="22" height="6" rx="3" fill="#e53935"/><rect x="108" y="86" width="22" height="6" rx="3" fill="#1e63e9"/><circle cx="84" cy="62" r="3" fill="' + edge + '"/><circle cx="84" cy="70" r="3" fill="' + edge + '"/>' : '<circle cx="86" cy="60" r="3.2" fill="#2a2f39" opacity=".7"/><circle cx="86" cy="73" r="3.2" fill="#2a2f39" opacity=".7"/>');
+  } else if (kind === 'indoor-pt') {
+    g = shadow + '<ellipse cx="100" cy="116" rx="34" ry="8" fill="' + edge + '"/><path d="M70 114 L76 78 H124 L130 114 Z" fill="url(#' + id + 'b)" stroke="' + edge + '" stroke-width="1.2"/><circle cx="100" cy="58" r="34" fill="url(#' + id + 's)" stroke="' + edge + '" stroke-width="1.2"/><rect x="74" y="44" width="52" height="30" rx="15" fill="#151a23"/>' + lens(100, 59, 10) + '<circle cx="118" cy="52" r="2.2" fill="#3fbf7f"/>';
+  } else if (kind === 'pt' || kind === 'pt2') {
+    const two = kind === 'pt2';
+    g = shadow + '<rect x="88" y="10" width="24" height="12" rx="3" fill="' + edge + '"/><path d="M76 22 H124 L118 52 H82 Z" fill="url(#' + id + 'b)" stroke="' + edge + '" stroke-width="1.2"/>' + (two ? '<rect x="80" y="30" width="40" height="16" rx="8" fill="#151a23"/>' + lens(100, 38, 6) : '') +
+      '<path d="M88 52 h24 v8 h-24z" fill="' + edge + '"/><circle cx="100" cy="88" r="32" fill="url(#' + id + 's)" stroke="' + edge + '" stroke-width="1.2"/><rect x="72" y="74" width="56" height="30" rx="15" fill="#151a23"/>' + lens(100, 89, 10) +
+      '<path d="M60 70 v-30 M140 70 v-30" stroke="' + edge + '" stroke-width="5" stroke-linecap="round"/>';
+  } else if (kind === 'solar') {
+    g = shadow + '<g transform="rotate(-14 60 50)"><rect x="18" y="22" width="78" height="50" rx="4" fill="#1b2a44" stroke="' + edge + '" stroke-width="1.5"/>' + [0, 1, 2].map(i => '<path d="M' + (18 + 26 * (i + 1)) + ' 22 v50" stroke="#4f6a96" stroke-width="1"/>').join('') + '<path d="M18 47 h78" stroke="#4f6a96" stroke-width="1"/></g><path d="M60 78 v34" stroke="' + edge + '" stroke-width="5"/>' +
+      '<rect x="118" y="34" width="44" height="22" rx="4" fill="url(#' + id + 'b)" stroke="' + edge + '" stroke-width="1.2"/><circle cx="140" cy="80" r="26" fill="url(#' + id + 's)" stroke="' + edge + '" stroke-width="1.2"/><rect x="118" y="68" width="44" height="24" rx="12" fill="#151a23"/>' + lens(140, 80, 8) + '<path d="M60 96 Q100 106 118 92" fill="none" stroke="#222" stroke-width="2"/>';
+  } else if (kind === 'dome') {
+    g = shadow + '<ellipse cx="100" cy="100" rx="58" ry="15" fill="' + edge + '"/><ellipse cx="100" cy="96" rx="58" ry="15" fill="url(#' + id + 'b)"/><path d="M58 92a42 34 0 0 1 84 0z" fill="#20252f" opacity=".92"/><path d="M66 82a36 26 0 0 1 30 -22" fill="none" stroke="#fff" stroke-width="3" opacity=".35" stroke-linecap="round"/>' + lens(106, 80, 10);
+  } else {
+    g = shadow + '<rect x="26" y="44" width="12" height="58" rx="4" fill="' + edge + '"/><path d="M38 74h22l10-8" stroke="' + edge + '" stroke-width="9" fill="none" stroke-linecap="round"/><g transform="translate(-10 2) rotate(-8 112 62)"><rect x="66" y="46" width="98" height="38" rx="15" fill="url(#' + id + 'b)" stroke="' + edge + '" stroke-width="1.2"/><path d="M60 44h110a6 6 0 0 1 0 12H66" fill="url(#' + id + 'b)" stroke="' + edge + '" stroke-width="1.2"/><rect x="156" y="49" width="12" height="32" rx="6" fill="#1a1f29"/>' + lens(162, 65, 9) + (dark ? '<text x="92" y="71" font-family="Arial" font-weight="700" font-size="11" fill="#c8ccd4">4K</text>' : '') + '</g>';
+  }
+  return '<svg viewBox="0 0 200 140" role="img" aria-label="Drawing of the camera">' + defs + g + '</svg>';
+}
+['cams', 'wcams'].forEach(id => $(id).addEventListener('click', e => {
+  const a = e.target.closest('[data-cam]'); if (!a) return; const c = CFG.cameras[+a.dataset.cam], t = T[lang];
+  $('f-cams').value = 1; $('f-pack').selectedIndex = 0; $('f-notes').value = t.cmOne + (lang === 'ar' ? c.nameAr : c.name) + ' (' + c.model + ')'; refreshSend();
+}));
+$('moTabs').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) { MO.group = b.dataset.g; render(); } });
+$('sols').addEventListener('click', e => {
+  const a = e.target.closest('[data-sol]'); if (!a) return; const x = CFG.solutions[+a.dataset.sol], t = T[lang];
+  $('f-pack').selectedIndex = 0; $('f-notes').value = t.moNote + (lang === 'ar' ? x.nameAr : x.name); refreshSend();
+});
+$('fixes').addEventListener('click', e => {
+  const a = e.target.closest('[data-fix]'); if (!a) return; const f = CFG.repairs[+a.dataset.fix], t = T[lang];
+  $('f-pack').selectedIndex = 0; $('f-cams').value = ''; $('f-notes').value = t.fxAsk + (lang === 'ar' ? f.nameAr : f.name); refreshSend(); setTimeout(() => $('f-notes').focus({ preventScroll: true }), 300);
+});
+$('plans').addEventListener('click', e => {
+  const a = e.target.closest('[data-plan]'); if (!a) return; const p = CFG.plans[+a.dataset.plan], t = T[lang];
+  $('f-pack').selectedIndex = 0; $('f-notes').value = t.caNote + (lang === 'ar' ? p.nameAr : p.name) + ' (' + p.price + ' ' + t.omr + ')'; refreshSend();
+});
+$('packs').addEventListener('click', e => { const a = e.target.closest('[data-pick]'); if (a) { $('f-pack').selectedIndex = +a.dataset.pick; refreshSend(); } });
+$('copy').onclick = async () => { try { await navigator.clipboard.writeText(message()); $('copy').textContent = T[lang].copied; } catch (e) {} };
+$('split').addEventListener('input', e => $('feed').style.setProperty('--split', e.target.value + '%'));
+const p2 = n => String(n).padStart(2, '0');
+function tick() { const d = new Date(); $('clock').textContent = p2(d.getHours()) + ':' + p2(d.getMinutes()) + ':' + p2(d.getSeconds()); $('date').textContent = d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()); }
+tick(); setInterval(tick, 1000);
+render();
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // One sweep on load so the comparison explains itself, then it rests at the middle.
+  const t0 = performance.now(), feed = $('feed'), sl = $('split');
+  (function sweep(now) { const k = Math.min(1, (now - t0) / 2600); const v = 50 + 30 * Math.sin(k * Math.PI * 2) * (1 - k); feed.style.setProperty('--split', v + '%'); sl.value = v; if (k < 1) requestAnimationFrame(sweep); })(t0);
+}
+</script>
+</body>
+</html>
