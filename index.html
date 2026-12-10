@@ -276,6 +276,15 @@ footer{padding:28px 0 44px;border-top:1px solid var(--line);color:var(--muted);f
 </div>
 
 <script>
+function waHref(num, text) {
+  const t = encodeURIComponent(text || '');
+  const web = 'https://api.whatsapp.com/send?phone=' + num + '&text=' + t;
+  const ua = navigator.userAgent || '';
+  if (/Android/i.test(ua)) return 'intent://send/?phone=' + num + '&text=' + t + '#Intent;scheme=whatsapp;S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
+  if (/iPhone|iPad|iPod/i.test(ua)) return 'whatsapp://send?phone=' + num + '&text=' + t;
+  return web;
+}
+function setWa(el, num, text) { const h = waHref(num, text); el.href = h; if (h.startsWith('http')) el.target = '_blank'; else el.removeAttribute('target'); }
 // Pure business logic shared by the app, the landing-page build and the tests.
 const Core = (() => {
   const r3 = n => Math.round((+n || 0) * 1000) / 1000;
@@ -955,7 +964,7 @@ function message() {
 }
 function refreshSend() {
   const m = message();
-  if (CFG.whatsapp) $('send').href = 'https://wa.me/' + CFG.whatsapp + '?text=' + encodeURIComponent(m);
+  if (CFG.whatsapp) setWa($('send'), CFG.whatsapp, m);
   $('msgOut').textContent = m;
 }
 function render() {
@@ -1032,7 +1041,7 @@ function fpShow() {
   res.innerHTML = '<span>' + esc(t.fpCams) + '</span><b class="big">' + n + '</b><span>' + esc(t.fpSees) + '</span><b>' + FP.pct + '%</b><span>' + esc(t.fpPrice) + '</span><b>' + (price ? esc(price) + ' ' + esc(t.omr) : esc(t.fpMany)) + '</b><span>' + esc(t.fpSize) + '</span><b dir="ltr">' + FP.site.size.w.toFixed(1) + ' × ' + FP.site.size.h.toFixed(1) + ' m</b>';
   const cover = { out: t.fpOut, in: t.fpIn, all: t.fpAll }[$('fp-cover').value], m = t.m;
   const msg = [m.head, m.cams + ': ' + n, m.pack + ': ' + (lang === 'ar' ? p.nameAr : p.name), m.notes + ': ' + t.fpNote + ' (' + cover + ', ' + FP.site.size.w.toFixed(1) + ' × ' + FP.site.size.h.toFixed(1) + ' m). ' + t.fpPic].join('\n');
-  send.href = 'https://wa.me/' + CFG.whatsapp + '?text=' + encodeURIComponent(msg);
+  setWa(send, CFG.whatsapp, msg);
 }
 $('fp-file').addEventListener('change', async e => {
   const f = e.target.files[0]; e.target.value = ''; if (!f) return;
